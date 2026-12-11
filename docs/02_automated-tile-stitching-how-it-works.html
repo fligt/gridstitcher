@@ -64,7 +64,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./01_this-is-a-quarto-markdown-notebook.html" rel="prev">
+<link href="./01_our-piles-of-files-problem.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
@@ -162,8 +162,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./01_this-is-a-quarto-markdown-notebook.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">This is a quarto markdown notebook</span></a>
+  <a href="./01_our-piles-of-files-problem.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Our piles-of-tiles problem</span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -200,12 +200,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>You can find a lot of tutorials how to do simple image stitching using two photos and that is no problem. But what to do when I want to make a panorama from 4-6 images or more?</p>
-<p>This question posted on stackoverflow, this article, make clear that robust automated stitching of multiple images presents a much harder problem. In case you are interested to learn how this works. Here follows a brief description of the consecutive steps of automated tile stitching algorithm implemented in gridstitcher.</p>
+<p><em>You can find a lot of tutorials how to do simple image stitching using two photos and that is no problem. But what to do when I want to make a panorama from 4-6 images or more?</em></p>
+<p>This question posted on <a href="https://stackoverflow.com/questions/24563173/stitch-multiple-images-using-opencv-python">stackoverflow</a>, and this <a href="https://web.archive.org/web/20140115053733/http://cs.bath.ac.uk:80/brown/papers/ijcv2007.pdf">article</a>, make clear that robust automated stitching of multiple images presents a much harder problem. In case you are interested to learn how this works. Here follows a brief description of the consecutive steps of automated tile stitching algorithm implemented in <code>gridstitcher</code>.</p>
 <section id="stitching-the-moon" class="level2">
 <h2 class="anchored" data-anchor-id="stitching-the-moon">Stitching the moon</h2>
 <p>Due to the limited resolution of Infra-Red Reflectography (IRR) camera’s, imaging was done by photographing 6x6 tiles for each of the 35 pages of the Rotterdam Falnama manuscript. All together quite an impressive pile of tiles. For now let’s take a look at the tiles for the Moon page of the Falnama.</p>
-<div id="766527e6" class="cell" data-execution_count="1">
+<div id="dea5d947" class="cell" data-execution_count="1">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> fairdatanow <span class="im">import</span> DataViewer, login, filters </span>
@@ -234,7 +234,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 .cell-output-ipywidget-background:has(> .lm-Widget > *[data-root-id]) {
   background-color: transparent !important;
 }
-</style><div id="41ef158d-2060-41f5-a5a5-d1f3496c0b12" role="alert" hidden=""></div>
+</style><div id="3aa1fc3a-e378-4c67-800e-0ac0f7e9454f" role="alert" hidden=""></div>
 </div>
 <div class="cell-output cell-output-display">
 <script type="application/javascript">
@@ -366,7 +366,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     if (!live_notebook) {
       return;
     }
-    const element = document.getElementById("41ef158d-2060-41f5-a5a5-d1f3496c0b12");
+    const element = document.getElementById("3aa1fc3a-e378-4c67-800e-0ac0f7e9454f");
     if (element == null || !element.hidden) {
       return;
     }
@@ -1093,12 +1093,12 @@ if (window.Jupyter !== undefined) {
 </script>
 </div>
 <div class="cell-output cell-output-display">
-<div id="d0c8b95f-b930-49b8-ae10-e03db3222e19">
-  <div id="c914e90c-a9af-488c-af0c-9a3311bff4b3" data-root-id="d0c8b95f-b930-49b8-ae10-e03db3222e19" style="display: contents;"></div>
+<div id="bcf9af8c-2709-4de2-abc2-a924fd8f818a">
+  <div id="e3fcbbee-a7e1-43a3-b417-bc8abad9b594" data-root-id="bcf9af8c-2709-4de2-abc2-a924fd8f818a" style="display: contents;"></div>
 </div>
 <script type="application/javascript">(function(root) {
-  var docs_json = {"1387213c-87da-41c2-b62f-509000eee679":{"version":"3.10.2","title":"Bokeh Application","config":{"type":"object","name":"DocumentConfig","id":"1764d87e-d5e5-41ab-b9b7-63c656040979","attributes":{"notifications":{"type":"object","name":"Notifications","id":"46374b48-80a3-4c7c-a2fa-2217bc64e417"}}},"roots":[{"type":"object","name":"panel.models.browser.BrowserInfo","id":"d0c8b95f-b930-49b8-ae10-e03db3222e19"},{"type":"object","name":"panel.models.comm_manager.CommManager","id":"3eb73040-1fea-4a1e-a59d-327f6e0c213e","attributes":{"plot_id":"d0c8b95f-b930-49b8-ae10-e03db3222e19","comm_id":"008278ebb4884a639f7a85c700a420e1","client_comm_id":"92cd162254ee416b8d02f6706b7be92c"}}],"defs":[{"type":"model","name":"ReactiveHTML1"},{"type":"model","name":"FlexBox1","properties":[{"name":"align_content","kind":"Any","default":"flex-start"},{"name":"align_items","kind":"Any","default":"flex-start"},{"name":"flex_direction","kind":"Any","default":"row"},{"name":"flex_wrap","kind":"Any","default":"wrap"},{"name":"gap","kind":"Any","default":""},{"name":"justify_content","kind":"Any","default":"flex-start"}]},{"type":"model","name":"FloatPanel1","properties":[{"name":"config","kind":"Any","default":{"type":"map"}},{"name":"contained","kind":"Any","default":true},{"name":"position","kind":"Any","default":"right-top"},{"name":"offsetx","kind":"Any","default":null},{"name":"offsety","kind":"Any","default":null},{"name":"theme","kind":"Any","default":"primary"},{"name":"status","kind":"Any","default":"normalized"}]},{"type":"model","name":"GridStack1","properties":[{"name":"ncols","kind":"Any","default":null},{"name":"nrows","kind":"Any","default":null},{"name":"allow_resize","kind":"Any","default":true},{"name":"allow_drag","kind":"Any","default":true},{"name":"state","kind":"Any","default":[]}]},{"type":"model","name":"Swipe1","properties":[{"name":"slider_width","kind":"Any","default":5},{"name":"slider_color","kind":"Any","default":"black"},{"name":"start","kind":"Any","default":0},{"name":"end","kind":"Any","default":100},{"name":"value","kind":"Any","default":50}]},{"type":"model","name":"DebuggerButtons1","properties":[{"name":"terminal_output","kind":"Any","default":""},{"name":"debug_name","kind":"Any","default":""},{"name":"clears","kind":"Any","default":0}]},{"type":"model","name":"ReactiveESM1","properties":[{"name":"esm_constants","kind":"Any","default":{"type":"map"}}]},{"type":"model","name":"JSComponent1","properties":[{"name":"esm_constants","kind":"Any","default":{"type":"map"}}]},{"type":"model","name":"ReactComponent1","properties":[{"name":"use_shadow_dom","kind":"Any","default":true},{"name":"esm_constants","kind":"Any","default":{"type":"map"}}]},{"type":"model","name":"AnyWidgetComponent1","properties":[{"name":"use_shadow_dom","kind":"Any","default":true},{"name":"esm_constants","kind":"Any","default":{"type":"map"}}]},{"type":"model","name":"FastWrapper1","properties":[{"name":"object","kind":"Any","default":null},{"name":"style","kind":"Any","default":null}]},{"type":"model","name":"NotificationArea1","properties":[{"name":"js_events","kind":"Any","default":{"type":"map"}},{"name":"max_notifications","kind":"Any","default":5},{"name":"notifications","kind":"Any","default":[]},{"name":"position","kind":"Any","default":"bottom-right"},{"name":"_clear","kind":"Any","default":0},{"name":"types","kind":"Any","default":[{"type":"map","entries":[["type","warning"],["background","#ffc107"],["icon",{"type":"map","entries":[["className","fas fa-exclamation-triangle"],["tagName","i"],["color","white"]]}]]},{"type":"map","entries":[["type","info"],["background","#007bff"],["icon",{"type":"map","entries":[["className","fas fa-info-circle"],["tagName","i"],["color","white"]]}]]}]}]},{"type":"model","name":"Notification","properties":[{"name":"background","kind":"Any","default":null},{"name":"duration","kind":"Any","default":3000},{"name":"icon","kind":"Any","default":null},{"name":"message","kind":"Any","default":""},{"name":"notification_type","kind":"Any","default":null},{"name":"_rendered","kind":"Any","default":false},{"name":"_destroyed","kind":"Any","default":false}]},{"type":"model","name":"TemplateActions1","properties":[{"name":"open_modal","kind":"Any","default":0},{"name":"close_modal","kind":"Any","default":0}]},{"type":"model","name":"BootstrapTemplateActions1","properties":[{"name":"open_modal","kind":"Any","default":0},{"name":"close_modal","kind":"Any","default":0}]},{"type":"model","name":"TemplateEditor1","properties":[{"name":"layout","kind":"Any","default":[]}]},{"type":"model","name":"MaterialTemplateActions1","properties":[{"name":"open_modal","kind":"Any","default":0},{"name":"close_modal","kind":"Any","default":0}]},{"type":"model","name":"ChatCopyIcon1","properties":[{"name":"fill","kind":"Any","default":"none"},{"name":"_synced","kind":"Any","default":null},{"name":"_request_sync","kind":"Any","default":0}]}]}};
-  var render_items = [{"docid":"1387213c-87da-41c2-b62f-509000eee679","roots":{"d0c8b95f-b930-49b8-ae10-e03db3222e19":"c914e90c-a9af-488c-af0c-9a3311bff4b3"},"root_ids":["d0c8b95f-b930-49b8-ae10-e03db3222e19"]}];
+  var docs_json = {"d5900b7c-67aa-4541-8174-ee8c81c87bf4":{"version":"3.10.2","title":"Bokeh Application","config":{"type":"object","name":"DocumentConfig","id":"1fbf28dd-0caf-401d-873e-be23d31d81f6","attributes":{"notifications":{"type":"object","name":"Notifications","id":"639d2754-be73-44ad-9637-aa22de364a9d"}}},"roots":[{"type":"object","name":"panel.models.browser.BrowserInfo","id":"bcf9af8c-2709-4de2-abc2-a924fd8f818a"},{"type":"object","name":"panel.models.comm_manager.CommManager","id":"a293be66-09aa-49d9-a5d7-1caa0ad8e482","attributes":{"plot_id":"bcf9af8c-2709-4de2-abc2-a924fd8f818a","comm_id":"9b0c9e35879840c7898462f7c5bf47e4","client_comm_id":"5c98c4bccba647aa8f48b22c3d9d8aab"}}],"defs":[{"type":"model","name":"ReactiveHTML1"},{"type":"model","name":"FlexBox1","properties":[{"name":"align_content","kind":"Any","default":"flex-start"},{"name":"align_items","kind":"Any","default":"flex-start"},{"name":"flex_direction","kind":"Any","default":"row"},{"name":"flex_wrap","kind":"Any","default":"wrap"},{"name":"gap","kind":"Any","default":""},{"name":"justify_content","kind":"Any","default":"flex-start"}]},{"type":"model","name":"FloatPanel1","properties":[{"name":"config","kind":"Any","default":{"type":"map"}},{"name":"contained","kind":"Any","default":true},{"name":"position","kind":"Any","default":"right-top"},{"name":"offsetx","kind":"Any","default":null},{"name":"offsety","kind":"Any","default":null},{"name":"theme","kind":"Any","default":"primary"},{"name":"status","kind":"Any","default":"normalized"}]},{"type":"model","name":"GridStack1","properties":[{"name":"ncols","kind":"Any","default":null},{"name":"nrows","kind":"Any","default":null},{"name":"allow_resize","kind":"Any","default":true},{"name":"allow_drag","kind":"Any","default":true},{"name":"state","kind":"Any","default":[]}]},{"type":"model","name":"Swipe1","properties":[{"name":"slider_width","kind":"Any","default":5},{"name":"slider_color","kind":"Any","default":"black"},{"name":"start","kind":"Any","default":0},{"name":"end","kind":"Any","default":100},{"name":"value","kind":"Any","default":50}]},{"type":"model","name":"DebuggerButtons1","properties":[{"name":"terminal_output","kind":"Any","default":""},{"name":"debug_name","kind":"Any","default":""},{"name":"clears","kind":"Any","default":0}]},{"type":"model","name":"ReactiveESM1","properties":[{"name":"esm_constants","kind":"Any","default":{"type":"map"}}]},{"type":"model","name":"JSComponent1","properties":[{"name":"esm_constants","kind":"Any","default":{"type":"map"}}]},{"type":"model","name":"ReactComponent1","properties":[{"name":"use_shadow_dom","kind":"Any","default":true},{"name":"esm_constants","kind":"Any","default":{"type":"map"}}]},{"type":"model","name":"AnyWidgetComponent1","properties":[{"name":"use_shadow_dom","kind":"Any","default":true},{"name":"esm_constants","kind":"Any","default":{"type":"map"}}]},{"type":"model","name":"FastWrapper1","properties":[{"name":"object","kind":"Any","default":null},{"name":"style","kind":"Any","default":null}]},{"type":"model","name":"NotificationArea1","properties":[{"name":"js_events","kind":"Any","default":{"type":"map"}},{"name":"max_notifications","kind":"Any","default":5},{"name":"notifications","kind":"Any","default":[]},{"name":"position","kind":"Any","default":"bottom-right"},{"name":"_clear","kind":"Any","default":0},{"name":"types","kind":"Any","default":[{"type":"map","entries":[["type","warning"],["background","#ffc107"],["icon",{"type":"map","entries":[["className","fas fa-exclamation-triangle"],["tagName","i"],["color","white"]]}]]},{"type":"map","entries":[["type","info"],["background","#007bff"],["icon",{"type":"map","entries":[["className","fas fa-info-circle"],["tagName","i"],["color","white"]]}]]}]}]},{"type":"model","name":"Notification","properties":[{"name":"background","kind":"Any","default":null},{"name":"duration","kind":"Any","default":3000},{"name":"icon","kind":"Any","default":null},{"name":"message","kind":"Any","default":""},{"name":"notification_type","kind":"Any","default":null},{"name":"_rendered","kind":"Any","default":false},{"name":"_destroyed","kind":"Any","default":false}]},{"type":"model","name":"TemplateActions1","properties":[{"name":"open_modal","kind":"Any","default":0},{"name":"close_modal","kind":"Any","default":0}]},{"type":"model","name":"BootstrapTemplateActions1","properties":[{"name":"open_modal","kind":"Any","default":0},{"name":"close_modal","kind":"Any","default":0}]},{"type":"model","name":"TemplateEditor1","properties":[{"name":"layout","kind":"Any","default":[]}]},{"type":"model","name":"MaterialTemplateActions1","properties":[{"name":"open_modal","kind":"Any","default":0},{"name":"close_modal","kind":"Any","default":0}]},{"type":"model","name":"ChatCopyIcon1","properties":[{"name":"fill","kind":"Any","default":"none"},{"name":"_synced","kind":"Any","default":null},{"name":"_request_sync","kind":"Any","default":0}]}]}};
+  var render_items = [{"docid":"d5900b7c-67aa-4541-8174-ee8c81c87bf4","roots":{"bcf9af8c-2709-4de2-abc2-a924fd8f818a":"e3fcbbee-a7e1-43a3-b417-bc8abad9b594"},"root_ids":["bcf9af8c-2709-4de2-abc2-a924fd8f818a"]}];
   var docs = Object.values(docs_json)
   if (!docs) {
     return
@@ -1170,7 +1170,7 @@ Ready with downloading 1260 selected remote files to local cache: /home/frank/.c
 </div>
 </div>
 <p>To perform the consecutive steps of the automated registration of the image tiles we first need to import and instantiate the <code>Tilegrid()</code> class.</p>
-<div id="d27dd1ac" class="cell" data-execution_count="2">
+<div id="1e733aa8" class="cell" data-execution_count="2">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> gridstitcher <span class="im">import</span> Tilegrid</span>
@@ -1189,7 +1189,7 @@ Ready with downloading 1260 selected remote files to local cache: /home/frank/.c
 </div>
 </div>
 <p>In <strong>step 2</strong> the <a href="https://docs.opencv.org/3.4/d1/de0/tutorial_py_feature_homography.html">SIFT-RANSAC algorithm</a> is used to obtain pairs of points that match corresponding features on adjacent tiles. These point pairs are computed and plotted with the <code>Tilegrid.get_ransac_pair_points()</code> method.</p>
-<div id="dacbf70e" class="cell" data-execution_count="3">
+<div id="0cb2f3fd" class="cell" data-execution_count="3">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>tg.get_ransac_pair_points()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -1207,7 +1207,7 @@ Ready with downloading 1260 selected remote files to local cache: /home/frank/.c
 </div>
 <p>In some cases warnings will be given that in specific the tile overlap pairs no corresponding feature points were detected. The absence of overlap pair is not a problem as long as each tile is connected at least with one other tile.</p>
 <p>In <strong>step 3</strong> the sum of distances for all RANSAC point pairs in the tile grid is minimized by shifting each individual tile left-right and up-down. Note that we do not rotate, scale or warp the images.</p>
-<div id="52b85734" class="cell" data-execution_count="4">
+<div id="de3301ec" class="cell" data-execution_count="4">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>tg.register_tiles() <span class="co"># 3) shift tiles to optimal overlap  </span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -1232,7 +1232,7 @@ Sum of tile distances: 443635.0     Sum of tile distances: 372048.0     Sum of t
 </div>
 </div>
 <p>In our example we observe that the registration of the individual tiles is successful. To make the composite image array use the method <code>Tilegrid.make_stitched()</code>. If you specify the option <code>save_to=</code> you can automatically save to an image file.</p>
-<div id="8c4b3827" class="cell" data-execution_count="5">
+<div id="691f8ef4" class="cell" data-execution_count="5">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>stitched_im <span class="op">=</span> tg.make_stitched(save_to<span class="op">=</span><span class="st">'stitched.png'</span>)</span>
@@ -1255,7 +1255,7 @@ Sum of tile distances: 443635.0     Sum of tile distances: 372048.0     Sum of t
 </section>
 <section id="functions" class="level2">
 <h2 class="anchored" data-anchor-id="functions">FUNCTIONS</h2>
-<div id="cbe4ae14" class="cell" data-execution_count="6">
+<div id="4e088ab1" class="cell" data-execution_count="6">
 <details class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="op">%%</span>writefile <span class="st">'../src/gridstitcher/stitcher.py'</span></span>
@@ -1274,396 +1274,414 @@ Sum of tile distances: 443635.0     Sum of tile distances: 372048.0     Sum of t
 <span id="cb12-14"><a href="#cb12-14" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb12-15"><a href="#cb12-15" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> Tilegrid(): </span>
 <span id="cb12-16"><a href="#cb12-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-17"><a href="#cb12-17" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> <span class="fu">__init__</span>(<span class="va">self</span>, im_files, nrows, ncols, filenames<span class="op">=</span><span class="va">True</span>, tile_borders<span class="op">=</span><span class="va">True</span>): </span>
+<span id="cb12-17"><a href="#cb12-17" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> <span class="fu">__init__</span>(<span class="va">self</span>, im_files, nrows, ncols, filenames<span class="op">=</span><span class="va">True</span>, tile_borders<span class="op">=</span><span class="va">True</span>, show_plot<span class="op">=</span><span class="va">True</span>, verbose<span class="op">=</span><span class="va">True</span>): </span>
 <span id="cb12-18"><a href="#cb12-18" aria-hidden="true" tabindex="-1"></a>        <span class="co">'''Create a Tilegrid object. '''</span> </span>
-<span id="cb12-19"><a href="#cb12-19" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-20"><a href="#cb12-20" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="ss">f'Initializing regular </span><span class="sc">{</span>nrows<span class="sc">}</span><span class="ss">x</span><span class="sc">{</span>ncols<span class="sc">}</span><span class="ss"> tile grid...'</span>)</span>
-<span id="cb12-21"><a href="#cb12-21" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-22"><a href="#cb12-22" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.im_files <span class="op">=</span> im_files</span>
-<span id="cb12-23"><a href="#cb12-23" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.im_names <span class="op">=</span> [os.path.basename(f) <span class="cf">for</span> f <span class="kw">in</span> im_files]</span>
-<span id="cb12-24"><a href="#cb12-24" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.ims <span class="op">=</span> [cv2.imread(f) <span class="cf">for</span> f <span class="kw">in</span> im_files] </span>
-<span id="cb12-25"><a href="#cb12-25" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.nrows <span class="op">=</span> nrows</span>
-<span id="cb12-26"><a href="#cb12-26" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.ncols <span class="op">=</span> ncols </span>
-<span id="cb12-27"><a href="#cb12-27" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-28"><a href="#cb12-28" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.tile_h, <span class="va">self</span>.tile_w <span class="op">=</span> <span class="va">self</span>.ims[<span class="dv">0</span>].shape[<span class="dv">0</span>:<span class="dv">2</span>]</span>
-<span id="cb12-29"><a href="#cb12-29" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.canvas_h, <span class="va">self</span>.canvas_w <span class="op">=</span> <span class="va">self</span>.tile_h <span class="op">*</span> nrows, <span class="va">self</span>.tile_w <span class="op">*</span> ncols</span>
+<span id="cb12-19"><a href="#cb12-19" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-20"><a href="#cb12-20" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> verbose: </span>
+<span id="cb12-21"><a href="#cb12-21" aria-hidden="true" tabindex="-1"></a>            <span class="bu">print</span>(<span class="ss">f'Initializing regular </span><span class="sc">{</span>nrows<span class="sc">}</span><span class="ss">x</span><span class="sc">{</span>ncols<span class="sc">}</span><span class="ss"> tile grid...'</span>)</span>
+<span id="cb12-22"><a href="#cb12-22" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-23"><a href="#cb12-23" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.verbose <span class="op">=</span> verbose</span>
+<span id="cb12-24"><a href="#cb12-24" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.show_plot <span class="op">=</span> show_plot  </span>
+<span id="cb12-25"><a href="#cb12-25" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.im_files <span class="op">=</span> im_files</span>
+<span id="cb12-26"><a href="#cb12-26" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.im_names <span class="op">=</span> [os.path.basename(f) <span class="cf">for</span> f <span class="kw">in</span> im_files]</span>
+<span id="cb12-27"><a href="#cb12-27" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.ims <span class="op">=</span> [cv2.imread(f) <span class="cf">for</span> f <span class="kw">in</span> im_files] </span>
+<span id="cb12-28"><a href="#cb12-28" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.nrows <span class="op">=</span> nrows</span>
+<span id="cb12-29"><a href="#cb12-29" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.ncols <span class="op">=</span> ncols </span>
 <span id="cb12-30"><a href="#cb12-30" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-31"><a href="#cb12-31" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.x0_flat <span class="op">=</span> get_x0_list(nrows, ncols, <span class="va">self</span>.tile_h, <span class="va">self</span>.tile_w) </span>
-<span id="cb12-32"><a href="#cb12-32" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.extent_list <span class="op">=</span> get_extent_list(<span class="va">self</span>.x0_flat, <span class="va">self</span>.tile_h, <span class="va">self</span>.tile_w) </span>
+<span id="cb12-31"><a href="#cb12-31" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.tile_h, <span class="va">self</span>.tile_w <span class="op">=</span> <span class="va">self</span>.ims[<span class="dv">0</span>].shape[<span class="dv">0</span>:<span class="dv">2</span>]</span>
+<span id="cb12-32"><a href="#cb12-32" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.canvas_h, <span class="va">self</span>.canvas_w <span class="op">=</span> <span class="va">self</span>.tile_h <span class="op">*</span> nrows, <span class="va">self</span>.tile_w <span class="op">*</span> ncols</span>
 <span id="cb12-33"><a href="#cb12-33" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-34"><a href="#cb12-34" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.plot_tiles(filenames<span class="op">=</span>filenames, tile_borders<span class="op">=</span>tile_borders)</span>
-<span id="cb12-35"><a href="#cb12-35" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-36"><a href="#cb12-36" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-37"><a href="#cb12-37" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> plot_tiles(<span class="va">self</span>, filenames<span class="op">=</span><span class="va">False</span>, exist<span class="op">=</span><span class="va">False</span>, tile_borders<span class="op">=</span><span class="va">False</span>): </span>
-<span id="cb12-38"><a href="#cb12-38" aria-hidden="true" tabindex="-1"></a>        <span class="co">'''Plot tilegrid for initial or repositioned (stitched) tiles.'''</span></span>
+<span id="cb12-34"><a href="#cb12-34" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.x0_flat <span class="op">=</span> get_x0_list(nrows, ncols, <span class="va">self</span>.tile_h, <span class="va">self</span>.tile_w) </span>
+<span id="cb12-35"><a href="#cb12-35" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.extent_list <span class="op">=</span> get_extent_list(<span class="va">self</span>.x0_flat, <span class="va">self</span>.tile_h, <span class="va">self</span>.tile_w) </span>
+<span id="cb12-36"><a href="#cb12-36" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-37"><a href="#cb12-37" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> show_plot: </span>
+<span id="cb12-38"><a href="#cb12-38" aria-hidden="true" tabindex="-1"></a>            <span class="va">self</span>.plot_tiles(filenames<span class="op">=</span>filenames, tile_borders<span class="op">=</span>tile_borders)</span>
 <span id="cb12-39"><a href="#cb12-39" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-40"><a href="#cb12-40" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> exist <span class="op">==</span> <span class="va">False</span>: </span>
-<span id="cb12-41"><a href="#cb12-41" aria-hidden="true" tabindex="-1"></a>            <span class="va">self</span>.fig, <span class="va">self</span>.ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>[<span class="dv">12</span>, <span class="dv">10</span>]) </span>
-<span id="cb12-42"><a href="#cb12-42" aria-hidden="true" tabindex="-1"></a>            </span>
-<span id="cb12-43"><a href="#cb12-43" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.ax.set_xlim(<span class="dv">0</span>, <span class="va">self</span>.canvas_w)</span>
-<span id="cb12-44"><a href="#cb12-44" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.ax.set_ylim(<span class="va">self</span>.canvas_h, <span class="dv">0</span>) </span>
-<span id="cb12-45"><a href="#cb12-45" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-46"><a href="#cb12-46" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-47"><a href="#cb12-47" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> i, im <span class="kw">in</span> <span class="bu">enumerate</span>(<span class="va">self</span>.ims): </span>
-<span id="cb12-48"><a href="#cb12-48" aria-hidden="true" tabindex="-1"></a>            <span class="co"># tiles </span></span>
-<span id="cb12-49"><a href="#cb12-49" aria-hidden="true" tabindex="-1"></a>            <span class="va">self</span>.ax.imshow(im, extent<span class="op">=</span><span class="va">self</span>.extent_list[i]) </span>
-<span id="cb12-50"><a href="#cb12-50" aria-hidden="true" tabindex="-1"></a>            <span class="co"># tile borders</span></span>
-<span id="cb12-51"><a href="#cb12-51" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> tile_borders: </span>
-<span id="cb12-52"><a href="#cb12-52" aria-hidden="true" tabindex="-1"></a>                l, r, b, t <span class="op">=</span> <span class="va">self</span>.extent_list[i] <span class="co"># extent = left, right, bottom, top</span></span>
-<span id="cb12-53"><a href="#cb12-53" aria-hidden="true" tabindex="-1"></a>                <span class="va">self</span>.ax.add_patch(Rectangle((l, t), <span class="va">self</span>.tile_w, <span class="va">self</span>.tile_h, edgecolor<span class="op">=</span>[<span class="dv">1</span>,<span class="dv">0</span>,<span class="dv">0</span>, <span class="fl">0.2</span>] , fill<span class="op">=</span><span class="va">False</span>)) </span>
-<span id="cb12-54"><a href="#cb12-54" aria-hidden="true" tabindex="-1"></a>            <span class="co"># filenames     </span></span>
-<span id="cb12-55"><a href="#cb12-55" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> filenames:  </span>
-<span id="cb12-56"><a href="#cb12-56" aria-hidden="true" tabindex="-1"></a>                <span class="va">self</span>.ax.text(l<span class="op">+</span><span class="fl">0.2</span><span class="op">*</span><span class="va">self</span>.tile_w, t<span class="op">+</span><span class="fl">0.3</span><span class="op">*</span><span class="va">self</span>.tile_h, <span class="ss">f'[</span><span class="sc">{</span>i<span class="sc">}</span><span class="ss">]</span><span class="sc">{</span><span class="va">self</span><span class="sc">.</span>im_names[i]<span class="sc">}</span><span class="ss">'</span>) </span>
-<span id="cb12-57"><a href="#cb12-57" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-58"><a href="#cb12-58" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="va">self</span>.fig, <span class="va">self</span>.ax </span>
-<span id="cb12-59"><a href="#cb12-59" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-60"><a href="#cb12-60" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-61"><a href="#cb12-61" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> plot_vectors(<span class="va">self</span>): </span>
-<span id="cb12-62"><a href="#cb12-62" aria-hidden="true" tabindex="-1"></a>        <span class="co">'''Plot vectors from `canvas_rpp_list` on active canvas `ax` with overlapping image pair list `oip_list`. '''</span></span>
+<span id="cb12-40"><a href="#cb12-40" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-41"><a href="#cb12-41" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> plot_tiles(<span class="va">self</span>, filenames<span class="op">=</span><span class="va">False</span>, exist<span class="op">=</span><span class="va">False</span>, tile_borders<span class="op">=</span><span class="va">False</span>): </span>
+<span id="cb12-42"><a href="#cb12-42" aria-hidden="true" tabindex="-1"></a>        <span class="co">'''Plot tilegrid for initial or repositioned (stitched) tiles.'''</span></span>
+<span id="cb12-43"><a href="#cb12-43" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-44"><a href="#cb12-44" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> exist <span class="op">==</span> <span class="va">False</span>: </span>
+<span id="cb12-45"><a href="#cb12-45" aria-hidden="true" tabindex="-1"></a>            <span class="va">self</span>.fig, <span class="va">self</span>.ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>[<span class="dv">12</span>, <span class="dv">10</span>]) </span>
+<span id="cb12-46"><a href="#cb12-46" aria-hidden="true" tabindex="-1"></a>            </span>
+<span id="cb12-47"><a href="#cb12-47" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.ax.set_xlim(<span class="dv">0</span>, <span class="va">self</span>.canvas_w)</span>
+<span id="cb12-48"><a href="#cb12-48" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.ax.set_ylim(<span class="va">self</span>.canvas_h, <span class="dv">0</span>) </span>
+<span id="cb12-49"><a href="#cb12-49" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-50"><a href="#cb12-50" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-51"><a href="#cb12-51" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> i, im <span class="kw">in</span> <span class="bu">enumerate</span>(<span class="va">self</span>.ims): </span>
+<span id="cb12-52"><a href="#cb12-52" aria-hidden="true" tabindex="-1"></a>            <span class="co"># tiles </span></span>
+<span id="cb12-53"><a href="#cb12-53" aria-hidden="true" tabindex="-1"></a>            <span class="va">self</span>.ax.imshow(im, extent<span class="op">=</span><span class="va">self</span>.extent_list[i]) </span>
+<span id="cb12-54"><a href="#cb12-54" aria-hidden="true" tabindex="-1"></a>            <span class="co"># tile borders</span></span>
+<span id="cb12-55"><a href="#cb12-55" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> tile_borders: </span>
+<span id="cb12-56"><a href="#cb12-56" aria-hidden="true" tabindex="-1"></a>                l, r, b, t <span class="op">=</span> <span class="va">self</span>.extent_list[i] <span class="co"># extent = left, right, bottom, top</span></span>
+<span id="cb12-57"><a href="#cb12-57" aria-hidden="true" tabindex="-1"></a>                <span class="va">self</span>.ax.add_patch(Rectangle((l, t), <span class="va">self</span>.tile_w, <span class="va">self</span>.tile_h, edgecolor<span class="op">=</span>[<span class="dv">1</span>,<span class="dv">0</span>,<span class="dv">0</span>, <span class="fl">0.2</span>] , fill<span class="op">=</span><span class="va">False</span>)) </span>
+<span id="cb12-58"><a href="#cb12-58" aria-hidden="true" tabindex="-1"></a>            <span class="co"># filenames     </span></span>
+<span id="cb12-59"><a href="#cb12-59" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> filenames:  </span>
+<span id="cb12-60"><a href="#cb12-60" aria-hidden="true" tabindex="-1"></a>                <span class="va">self</span>.ax.text(l<span class="op">+</span><span class="fl">0.2</span><span class="op">*</span><span class="va">self</span>.tile_w, t<span class="op">+</span><span class="fl">0.3</span><span class="op">*</span><span class="va">self</span>.tile_h, <span class="ss">f'[</span><span class="sc">{</span>i<span class="sc">}</span><span class="ss">]</span><span class="sc">{</span><span class="va">self</span><span class="sc">.</span>im_names[i]<span class="sc">}</span><span class="ss">'</span>) </span>
+<span id="cb12-61"><a href="#cb12-61" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-62"><a href="#cb12-62" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="va">self</span>.fig, <span class="va">self</span>.ax </span>
 <span id="cb12-63"><a href="#cb12-63" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-64"><a href="#cb12-64" aria-hidden="true" tabindex="-1"></a>        plot_vectors(<span class="va">self</span>.canvas_rpp_list, <span class="va">self</span>.oip_list, <span class="va">self</span>.ax)            </span>
-<span id="cb12-65"><a href="#cb12-65" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-66"><a href="#cb12-66" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-67"><a href="#cb12-67" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> get_ransac_pair_points(<span class="va">self</span>): </span>
-<span id="cb12-68"><a href="#cb12-68" aria-hidden="true" tabindex="-1"></a>        <span class="co">'''Compute corresponding pair points with the SIFT-RANSAC algorithm for each overlapping tile pair. </span></span>
-<span id="cb12-69"><a href="#cb12-69" aria-hidden="true" tabindex="-1"></a><span class="co">        </span></span>
-<span id="cb12-70"><a href="#cb12-70" aria-hidden="true" tabindex="-1"></a><span class="co">        Subsequently, remove outliers and empty pairs. '''</span></span>
-<span id="cb12-71"><a href="#cb12-71" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-72"><a href="#cb12-72" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="st">'Detecting corresponding SIFT RANSAC point pairs...'</span>)</span>
-<span id="cb12-73"><a href="#cb12-73" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-74"><a href="#cb12-74" aria-hidden="true" tabindex="-1"></a>        kpts_descr_list <span class="op">=</span> make_kpts_descr_list(<span class="va">self</span>.ims)</span>
-<span id="cb12-75"><a href="#cb12-75" aria-hidden="true" tabindex="-1"></a>        oip_list <span class="op">=</span> make_overlap_image_pairs(<span class="va">self</span>.nrows, <span class="va">self</span>.ncols)</span>
-<span id="cb12-76"><a href="#cb12-76" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-77"><a href="#cb12-77" aria-hidden="true" tabindex="-1"></a>        <span class="co"># preliminary with outliers </span></span>
-<span id="cb12-78"><a href="#cb12-78" aria-hidden="true" tabindex="-1"></a>        rpp_list, _ <span class="op">=</span> get_ransac_pair_points(oip_list, kpts_descr_list) </span>
-<span id="cb12-79"><a href="#cb12-79" aria-hidden="true" tabindex="-1"></a>        <span class="co"># remove outliers </span></span>
-<span id="cb12-80"><a href="#cb12-80" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.rpp_list, <span class="va">self</span>.oip_list <span class="op">=</span> remove_outliers(rpp_list, oip_list, <span class="va">self</span>.nrows, <span class="va">self</span>.ncols, </span>
-<span id="cb12-81"><a href="#cb12-81" aria-hidden="true" tabindex="-1"></a>                                                       max_delta<span class="op">=</span><span class="dv">20</span>, verbose<span class="op">=</span><span class="va">True</span>)</span>
-<span id="cb12-82"><a href="#cb12-82" aria-hidden="true" tabindex="-1"></a>        <span class="co"># compute canvas coordinates </span></span>
-<span id="cb12-83"><a href="#cb12-83" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.canvas_rpp_list <span class="op">=</span> get_canvas_rpp_list(<span class="va">self</span>.rpp_list, <span class="va">self</span>.oip_list, <span class="va">self</span>.x0_flat) </span>
-<span id="cb12-84"><a href="#cb12-84" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-85"><a href="#cb12-85" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.plot_vectors()</span>
-<span id="cb12-86"><a href="#cb12-86" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-87"><a href="#cb12-87" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="va">self</span>.fig</span>
-<span id="cb12-88"><a href="#cb12-88" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-64"><a href="#cb12-64" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-65"><a href="#cb12-65" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> plot_vectors(<span class="va">self</span>): </span>
+<span id="cb12-66"><a href="#cb12-66" aria-hidden="true" tabindex="-1"></a>        <span class="co">'''Plot vectors from `canvas_rpp_list` on active canvas `ax` with overlapping image pair list `oip_list`. '''</span></span>
+<span id="cb12-67"><a href="#cb12-67" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-68"><a href="#cb12-68" aria-hidden="true" tabindex="-1"></a>        plot_vectors(<span class="va">self</span>.canvas_rpp_list, <span class="va">self</span>.oip_list, <span class="va">self</span>.ax)            </span>
+<span id="cb12-69"><a href="#cb12-69" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-70"><a href="#cb12-70" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-71"><a href="#cb12-71" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> get_ransac_pair_points(<span class="va">self</span>): </span>
+<span id="cb12-72"><a href="#cb12-72" aria-hidden="true" tabindex="-1"></a>        <span class="co">'''Compute corresponding pair points with the SIFT-RANSAC algorithm for each overlapping tile pair. </span></span>
+<span id="cb12-73"><a href="#cb12-73" aria-hidden="true" tabindex="-1"></a><span class="co">        </span></span>
+<span id="cb12-74"><a href="#cb12-74" aria-hidden="true" tabindex="-1"></a><span class="co">        Subsequently, remove outliers and empty pairs. '''</span></span>
+<span id="cb12-75"><a href="#cb12-75" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-76"><a href="#cb12-76" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="va">self</span>.verbose: </span>
+<span id="cb12-77"><a href="#cb12-77" aria-hidden="true" tabindex="-1"></a>            <span class="bu">print</span>(<span class="st">'Detecting corresponding SIFT RANSAC point pairs...'</span>)</span>
+<span id="cb12-78"><a href="#cb12-78" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-79"><a href="#cb12-79" aria-hidden="true" tabindex="-1"></a>        kpts_descr_list <span class="op">=</span> make_kpts_descr_list(<span class="va">self</span>.ims)</span>
+<span id="cb12-80"><a href="#cb12-80" aria-hidden="true" tabindex="-1"></a>        oip_list <span class="op">=</span> make_overlap_image_pairs(<span class="va">self</span>.nrows, <span class="va">self</span>.ncols)</span>
+<span id="cb12-81"><a href="#cb12-81" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-82"><a href="#cb12-82" aria-hidden="true" tabindex="-1"></a>        <span class="co"># preliminary with outliers </span></span>
+<span id="cb12-83"><a href="#cb12-83" aria-hidden="true" tabindex="-1"></a>        rpp_list, _ <span class="op">=</span> get_ransac_pair_points(oip_list, kpts_descr_list) </span>
+<span id="cb12-84"><a href="#cb12-84" aria-hidden="true" tabindex="-1"></a>        <span class="co"># remove outliers </span></span>
+<span id="cb12-85"><a href="#cb12-85" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.rpp_list, <span class="va">self</span>.oip_list <span class="op">=</span> remove_outliers(rpp_list, oip_list, <span class="va">self</span>.nrows, <span class="va">self</span>.ncols, </span>
+<span id="cb12-86"><a href="#cb12-86" aria-hidden="true" tabindex="-1"></a>                                                       max_delta<span class="op">=</span><span class="dv">20</span>, verbose<span class="op">=</span><span class="va">self</span>.verbose)</span>
+<span id="cb12-87"><a href="#cb12-87" aria-hidden="true" tabindex="-1"></a>        <span class="co"># compute canvas coordinates </span></span>
+<span id="cb12-88"><a href="#cb12-88" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.canvas_rpp_list <span class="op">=</span> get_canvas_rpp_list(<span class="va">self</span>.rpp_list, <span class="va">self</span>.oip_list, <span class="va">self</span>.x0_flat) </span>
 <span id="cb12-89"><a href="#cb12-89" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-90"><a href="#cb12-90" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> register_tiles(<span class="va">self</span>): </span>
-<span id="cb12-91"><a href="#cb12-91" aria-hidden="true" tabindex="-1"></a>        <span class="co">'''Minimize sum of pairwise average distances with BFGS method. '''</span></span>
-<span id="cb12-92"><a href="#cb12-92" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-93"><a href="#cb12-93" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="st">'Registering tiles...'</span>)        </span>
+<span id="cb12-90"><a href="#cb12-90" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="va">self</span>.show_plot:  </span>
+<span id="cb12-91"><a href="#cb12-91" aria-hidden="true" tabindex="-1"></a>            <span class="va">self</span>.plot_vectors()</span>
+<span id="cb12-92"><a href="#cb12-92" aria-hidden="true" tabindex="-1"></a>            <span class="cf">return</span> <span class="va">self</span>.fig</span>
+<span id="cb12-93"><a href="#cb12-93" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb12-94"><a href="#cb12-94" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-95"><a href="#cb12-95" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.pdistance <span class="op">=</span> partial(total_distance, rpp_list<span class="op">=</span><span class="va">self</span>.rpp_list, oip_list<span class="op">=</span><span class="va">self</span>.oip_list)</span>
-<span id="cb12-96"><a href="#cb12-96" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.result <span class="op">=</span> sop.minimize(<span class="va">self</span>.pdistance, <span class="va">self</span>.x0_flat, method<span class="op">=</span><span class="st">'BFGS'</span>, options<span class="op">=</span>{<span class="st">'disp'</span>: <span class="va">True</span>}, callback<span class="op">=</span><span class="va">self</span>.report_progress)</span>
-<span id="cb12-97"><a href="#cb12-97" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-98"><a href="#cb12-98" aria-hidden="true" tabindex="-1"></a>        <span class="co"># update marker positions on canvas </span></span>
-<span id="cb12-99"><a href="#cb12-99" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.canvas_rpp_list <span class="op">=</span> get_canvas_rpp_list(<span class="va">self</span>.rpp_list, <span class="va">self</span>.oip_list, <span class="va">self</span>.result.x)</span>
-<span id="cb12-100"><a href="#cb12-100" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.extent_list <span class="op">=</span> get_extent_list(<span class="va">self</span>.result.x, <span class="va">self</span>.tile_h, <span class="va">self</span>.tile_w) </span>
-<span id="cb12-101"><a href="#cb12-101" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-102"><a href="#cb12-102" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.ax.cla() </span>
-<span id="cb12-103"><a href="#cb12-103" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.plot_tiles(exist<span class="op">=</span><span class="va">True</span>)</span>
-<span id="cb12-104"><a href="#cb12-104" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.plot_vectors() </span>
-<span id="cb12-105"><a href="#cb12-105" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-106"><a href="#cb12-106" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="va">self</span>.fig</span>
+<span id="cb12-95"><a href="#cb12-95" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> register_tiles(<span class="va">self</span>): </span>
+<span id="cb12-96"><a href="#cb12-96" aria-hidden="true" tabindex="-1"></a>        <span class="co">'''Minimize sum of pairwise average distances with BFGS method. '''</span></span>
+<span id="cb12-97"><a href="#cb12-97" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-98"><a href="#cb12-98" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="va">self</span>.verbose: </span>
+<span id="cb12-99"><a href="#cb12-99" aria-hidden="true" tabindex="-1"></a>            <span class="bu">print</span>(<span class="st">'Registering tiles...'</span>)        </span>
+<span id="cb12-100"><a href="#cb12-100" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-101"><a href="#cb12-101" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.pdistance <span class="op">=</span> partial(total_distance, rpp_list<span class="op">=</span><span class="va">self</span>.rpp_list, oip_list<span class="op">=</span><span class="va">self</span>.oip_list)</span>
+<span id="cb12-102"><a href="#cb12-102" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.result <span class="op">=</span> sop.minimize(<span class="va">self</span>.pdistance, <span class="va">self</span>.x0_flat, method<span class="op">=</span><span class="st">'BFGS'</span>, options<span class="op">=</span>{<span class="st">'disp'</span>: <span class="va">self</span>.verbose}, callback<span class="op">=</span><span class="va">self</span>.report_progress)</span>
+<span id="cb12-103"><a href="#cb12-103" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-104"><a href="#cb12-104" aria-hidden="true" tabindex="-1"></a>        <span class="co"># update marker positions on canvas </span></span>
+<span id="cb12-105"><a href="#cb12-105" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.canvas_rpp_list <span class="op">=</span> get_canvas_rpp_list(<span class="va">self</span>.rpp_list, <span class="va">self</span>.oip_list, <span class="va">self</span>.result.x)</span>
+<span id="cb12-106"><a href="#cb12-106" aria-hidden="true" tabindex="-1"></a>        <span class="va">self</span>.extent_list <span class="op">=</span> get_extent_list(<span class="va">self</span>.result.x, <span class="va">self</span>.tile_h, <span class="va">self</span>.tile_w) </span>
 <span id="cb12-107"><a href="#cb12-107" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-108"><a href="#cb12-108" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-109"><a href="#cb12-109" aria-hidden="true" tabindex="-1"></a>    <span class="co">#x_log = []</span></span>
-<span id="cb12-110"><a href="#cb12-110" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> report_progress(<span class="va">self</span>, x): </span>
-<span id="cb12-111"><a href="#cb12-111" aria-hidden="true" tabindex="-1"></a>        <span class="co">'''Callback function that stores the intermediate results of the tile distances minimization iteration. </span></span>
-<span id="cb12-112"><a href="#cb12-112" aria-hidden="true" tabindex="-1"></a><span class="co">    </span></span>
-<span id="cb12-113"><a href="#cb12-113" aria-hidden="true" tabindex="-1"></a><span class="co">        '''</span> </span>
-<span id="cb12-114"><a href="#cb12-114" aria-hidden="true" tabindex="-1"></a>        <span class="co">#global x_log </span></span>
-<span id="cb12-115"><a href="#cb12-115" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-116"><a href="#cb12-116" aria-hidden="true" tabindex="-1"></a>        <span class="co">#x_log.append(x)</span></span>
-<span id="cb12-117"><a href="#cb12-117" aria-hidden="true" tabindex="-1"></a>        dist <span class="op">=</span> np.<span class="bu">round</span>(<span class="va">self</span>.pdistance(x)) </span>
-<span id="cb12-118"><a href="#cb12-118" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-119"><a href="#cb12-119" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="ss">f'Sum of tile distances: </span><span class="sc">{</span>dist<span class="sc">}</span><span class="ss">     '</span>, end<span class="op">=</span><span class="st">'</span><span class="ch">\r</span><span class="st">'</span>)</span>
-<span id="cb12-120"><a href="#cb12-120" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-121"><a href="#cb12-121" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> make_stitched(<span class="va">self</span>, save_to<span class="op">=</span><span class="va">None</span>):</span>
+<span id="cb12-108"><a href="#cb12-108" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="va">self</span>.show_plot:     </span>
+<span id="cb12-109"><a href="#cb12-109" aria-hidden="true" tabindex="-1"></a>            <span class="va">self</span>.ax.cla() </span>
+<span id="cb12-110"><a href="#cb12-110" aria-hidden="true" tabindex="-1"></a>            <span class="va">self</span>.plot_tiles(exist<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb12-111"><a href="#cb12-111" aria-hidden="true" tabindex="-1"></a>            <span class="va">self</span>.plot_vectors() </span>
+<span id="cb12-112"><a href="#cb12-112" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-113"><a href="#cb12-113" aria-hidden="true" tabindex="-1"></a>            <span class="cf">return</span> <span class="va">self</span>.fig</span>
+<span id="cb12-114"><a href="#cb12-114" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-115"><a href="#cb12-115" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-116"><a href="#cb12-116" aria-hidden="true" tabindex="-1"></a>    <span class="co">#x_log = []</span></span>
+<span id="cb12-117"><a href="#cb12-117" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> report_progress(<span class="va">self</span>, x): </span>
+<span id="cb12-118"><a href="#cb12-118" aria-hidden="true" tabindex="-1"></a>        <span class="co">'''Callback function that stores the intermediate results of the tile distances minimization iteration. </span></span>
+<span id="cb12-119"><a href="#cb12-119" aria-hidden="true" tabindex="-1"></a><span class="co">    </span></span>
+<span id="cb12-120"><a href="#cb12-120" aria-hidden="true" tabindex="-1"></a><span class="co">        '''</span> </span>
+<span id="cb12-121"><a href="#cb12-121" aria-hidden="true" tabindex="-1"></a>        <span class="co">#global x_log </span></span>
 <span id="cb12-122"><a href="#cb12-122" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-123"><a href="#cb12-123" aria-hidden="true" tabindex="-1"></a>        stitched_im <span class="op">=</span> make_stitched(<span class="va">self</span>.ims, <span class="va">self</span>.extent_list, save_to<span class="op">=</span>save_to)</span>
-<span id="cb12-124"><a href="#cb12-124" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-125"><a href="#cb12-125" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> stitched_im</span>
-<span id="cb12-126"><a href="#cb12-126" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-123"><a href="#cb12-123" aria-hidden="true" tabindex="-1"></a>        <span class="co">#x_log.append(x)</span></span>
+<span id="cb12-124"><a href="#cb12-124" aria-hidden="true" tabindex="-1"></a>        dist <span class="op">=</span> np.<span class="bu">round</span>(<span class="va">self</span>.pdistance(x)) </span>
+<span id="cb12-125"><a href="#cb12-125" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="va">self</span>.verbose: </span>
+<span id="cb12-126"><a href="#cb12-126" aria-hidden="true" tabindex="-1"></a>            <span class="bu">print</span>(<span class="ss">f'Sum of tile distances: </span><span class="sc">{</span>dist<span class="sc">}</span><span class="ss">     '</span>, end<span class="op">=</span><span class="st">'</span><span class="ch">\r</span><span class="st">'</span>)</span>
 <span id="cb12-127"><a href="#cb12-127" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-128"><a href="#cb12-128" aria-hidden="true" tabindex="-1"></a><span class="co">## FUNCTIONS ## </span></span>
-<span id="cb12-129"><a href="#cb12-129" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-130"><a href="#cb12-130" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> make_kpts_descr_list(ims): </span>
-<span id="cb12-131"><a href="#cb12-131" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Create keypoints and descriptors list for al images `ims`.</span></span>
-<span id="cb12-132"><a href="#cb12-132" aria-hidden="true" tabindex="-1"></a><span class="co">    '''</span></span>
-<span id="cb12-133"><a href="#cb12-133" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-134"><a href="#cb12-134" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Initialize SIFT detector: scale-invariant feature transform (you can use ORB if SIFT is not available)</span></span>
-<span id="cb12-135"><a href="#cb12-135" aria-hidden="true" tabindex="-1"></a>    sift <span class="op">=</span> cv2.SIFT_create()</span>
-<span id="cb12-136"><a href="#cb12-136" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-137"><a href="#cb12-137" aria-hidden="true" tabindex="-1"></a>    kpts_descr_list <span class="op">=</span> []</span>
-<span id="cb12-138"><a href="#cb12-138" aria-hidden="true" tabindex="-1"></a>    pts_list <span class="op">=</span> []</span>
-<span id="cb12-139"><a href="#cb12-139" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> im <span class="kw">in</span> ims: </span>
-<span id="cb12-140"><a href="#cb12-140" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-141"><a href="#cb12-141" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Convert images to grayscale for keypoint detection</span></span>
-<span id="cb12-142"><a href="#cb12-142" aria-hidden="true" tabindex="-1"></a>        im_gray <span class="op">=</span> cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)</span>
+<span id="cb12-128"><a href="#cb12-128" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> make_stitched(<span class="va">self</span>, save_to<span class="op">=</span><span class="va">None</span>):</span>
+<span id="cb12-129"><a href="#cb12-129" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-130"><a href="#cb12-130" aria-hidden="true" tabindex="-1"></a>        stitched_im <span class="op">=</span> make_stitched(<span class="va">self</span>.ims, <span class="va">self</span>.extent_list, save_to<span class="op">=</span>save_to)</span>
+<span id="cb12-131"><a href="#cb12-131" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-132"><a href="#cb12-132" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> stitched_im</span>
+<span id="cb12-133"><a href="#cb12-133" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-134"><a href="#cb12-134" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-135"><a href="#cb12-135" aria-hidden="true" tabindex="-1"></a><span class="co">## FUNCTIONS ## </span></span>
+<span id="cb12-136"><a href="#cb12-136" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-137"><a href="#cb12-137" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> make_kpts_descr_list(ims): </span>
+<span id="cb12-138"><a href="#cb12-138" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Create keypoints and descriptors list for al images `ims`.</span></span>
+<span id="cb12-139"><a href="#cb12-139" aria-hidden="true" tabindex="-1"></a><span class="co">    '''</span></span>
+<span id="cb12-140"><a href="#cb12-140" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-141"><a href="#cb12-141" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Initialize SIFT detector: scale-invariant feature transform (you can use ORB if SIFT is not available)</span></span>
+<span id="cb12-142"><a href="#cb12-142" aria-hidden="true" tabindex="-1"></a>    sift <span class="op">=</span> cv2.SIFT_create()</span>
 <span id="cb12-143"><a href="#cb12-143" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-144"><a href="#cb12-144" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Detect keypoints and descriptors</span></span>
-<span id="cb12-145"><a href="#cb12-145" aria-hidden="true" tabindex="-1"></a>        keypoints, descriptors <span class="op">=</span> sift.detectAndCompute(im_gray, <span class="va">None</span>) </span>
-<span id="cb12-146"><a href="#cb12-146" aria-hidden="true" tabindex="-1"></a>        kpts_descr_list.append([keypoints, descriptors])</span>
-<span id="cb12-147"><a href="#cb12-147" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-148"><a href="#cb12-148" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> kpts_descr_list</span>
-<span id="cb12-149"><a href="#cb12-149" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-150"><a href="#cb12-150" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-151"><a href="#cb12-151" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> make_overlap_image_pairs(nrows, ncols): </span>
-<span id="cb12-152"><a href="#cb12-152" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Generate image pair indices for horizontal and vertical overlap pairs.'''</span> </span>
-<span id="cb12-153"><a href="#cb12-153" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-154"><a href="#cb12-154" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-155"><a href="#cb12-155" aria-hidden="true" tabindex="-1"></a>    voips <span class="op">=</span> [] <span class="co"># vertical neighbors </span></span>
-<span id="cb12-156"><a href="#cb12-156" aria-hidden="true" tabindex="-1"></a>    hoips <span class="op">=</span> [] <span class="co"># horizontal neighbors </span></span>
-<span id="cb12-157"><a href="#cb12-157" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-158"><a href="#cb12-158" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> row_i <span class="kw">in</span> <span class="bu">range</span>(nrows <span class="op">-</span> <span class="dv">1</span>): </span>
-<span id="cb12-159"><a href="#cb12-159" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> col_i <span class="kw">in</span> <span class="bu">range</span>(ncols): </span>
-<span id="cb12-160"><a href="#cb12-160" aria-hidden="true" tabindex="-1"></a>            voips.append([row_i <span class="op">*</span> nrows <span class="op">+</span> col_i, (row_i <span class="op">+</span> <span class="dv">1</span>)<span class="op">*</span> nrows <span class="op">+</span> col_i])</span>
-<span id="cb12-161"><a href="#cb12-161" aria-hidden="true" tabindex="-1"></a>     </span>
-<span id="cb12-162"><a href="#cb12-162" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> col_i <span class="kw">in</span> <span class="bu">range</span>(ncols <span class="op">-</span> <span class="dv">1</span>): </span>
-<span id="cb12-163"><a href="#cb12-163" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> row_i <span class="kw">in</span> <span class="bu">range</span>(nrows): </span>
-<span id="cb12-164"><a href="#cb12-164" aria-hidden="true" tabindex="-1"></a>            hoips.append([row_i <span class="op">*</span> nrows <span class="op">+</span> col_i, row_i <span class="op">*</span> nrows <span class="op">+</span> col_i <span class="op">+</span> <span class="dv">1</span>])</span>
-<span id="cb12-165"><a href="#cb12-165" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-166"><a href="#cb12-166" aria-hidden="true" tabindex="-1"></a>    oips <span class="op">=</span> voips <span class="op">+</span> hoips</span>
-<span id="cb12-167"><a href="#cb12-167" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-168"><a href="#cb12-168" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> oips</span>
-<span id="cb12-169"><a href="#cb12-169" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-170"><a href="#cb12-170" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-171"><a href="#cb12-171" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> get_ransac_pair_points(oips, kpts_descr_list): </span>
-<span id="cb12-172"><a href="#cb12-172" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-173"><a href="#cb12-173" aria-hidden="true" tabindex="-1"></a>    ransac_points_pair_list <span class="op">=</span> []</span>
-<span id="cb12-174"><a href="#cb12-174" aria-hidden="true" tabindex="-1"></a>    ransac_matrix_list <span class="op">=</span> []</span>
-<span id="cb12-175"><a href="#cb12-175" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-176"><a href="#cb12-176" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i, j <span class="kw">in</span> oips: </span>
-<span id="cb12-177"><a href="#cb12-177" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-178"><a href="#cb12-178" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Detect keypoints and descriptors</span></span>
-<span id="cb12-179"><a href="#cb12-179" aria-hidden="true" tabindex="-1"></a>        keypoints1, descriptors1 <span class="op">=</span> kpts_descr_list[i] <span class="co">#sift.detectAndCompute(im1_gray, None)</span></span>
-<span id="cb12-180"><a href="#cb12-180" aria-hidden="true" tabindex="-1"></a>        keypoints2, descriptors2 <span class="op">=</span> kpts_descr_list[j] <span class="co">#sift.detectAndCompute(im2_gray, None)</span></span>
-<span id="cb12-181"><a href="#cb12-181" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-182"><a href="#cb12-182" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Use BFMatcher to find the best matches</span></span>
-<span id="cb12-183"><a href="#cb12-183" aria-hidden="true" tabindex="-1"></a>        bf <span class="op">=</span> cv2.BFMatcher(cv2.NORM_L2, crossCheck<span class="op">=</span><span class="va">True</span>)</span>
-<span id="cb12-184"><a href="#cb12-184" aria-hidden="true" tabindex="-1"></a>        matches <span class="op">=</span> bf.match(descriptors1, descriptors2)</span>
-<span id="cb12-185"><a href="#cb12-185" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-186"><a href="#cb12-186" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Sort the matches based on distance (best matches first)</span></span>
-<span id="cb12-187"><a href="#cb12-187" aria-hidden="true" tabindex="-1"></a>        matches <span class="op">=</span> <span class="bu">sorted</span>(matches, key<span class="op">=</span><span class="kw">lambda</span> x: x.distance)</span>
+<span id="cb12-144"><a href="#cb12-144" aria-hidden="true" tabindex="-1"></a>    kpts_descr_list <span class="op">=</span> []</span>
+<span id="cb12-145"><a href="#cb12-145" aria-hidden="true" tabindex="-1"></a>    pts_list <span class="op">=</span> []</span>
+<span id="cb12-146"><a href="#cb12-146" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> im <span class="kw">in</span> ims: </span>
+<span id="cb12-147"><a href="#cb12-147" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-148"><a href="#cb12-148" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Convert images to grayscale for keypoint detection</span></span>
+<span id="cb12-149"><a href="#cb12-149" aria-hidden="true" tabindex="-1"></a>        im_gray <span class="op">=</span> cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)</span>
+<span id="cb12-150"><a href="#cb12-150" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-151"><a href="#cb12-151" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Detect keypoints and descriptors</span></span>
+<span id="cb12-152"><a href="#cb12-152" aria-hidden="true" tabindex="-1"></a>        keypoints, descriptors <span class="op">=</span> sift.detectAndCompute(im_gray, <span class="va">None</span>) </span>
+<span id="cb12-153"><a href="#cb12-153" aria-hidden="true" tabindex="-1"></a>        kpts_descr_list.append([keypoints, descriptors])</span>
+<span id="cb12-154"><a href="#cb12-154" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-155"><a href="#cb12-155" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> kpts_descr_list</span>
+<span id="cb12-156"><a href="#cb12-156" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-157"><a href="#cb12-157" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-158"><a href="#cb12-158" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> make_overlap_image_pairs(nrows, ncols): </span>
+<span id="cb12-159"><a href="#cb12-159" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Generate image pair indices for horizontal and vertical overlap pairs.'''</span> </span>
+<span id="cb12-160"><a href="#cb12-160" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-161"><a href="#cb12-161" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-162"><a href="#cb12-162" aria-hidden="true" tabindex="-1"></a>    voips <span class="op">=</span> [] <span class="co"># vertical neighbors </span></span>
+<span id="cb12-163"><a href="#cb12-163" aria-hidden="true" tabindex="-1"></a>    hoips <span class="op">=</span> [] <span class="co"># horizontal neighbors </span></span>
+<span id="cb12-164"><a href="#cb12-164" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-165"><a href="#cb12-165" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> row_i <span class="kw">in</span> <span class="bu">range</span>(nrows <span class="op">-</span> <span class="dv">1</span>): </span>
+<span id="cb12-166"><a href="#cb12-166" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> col_i <span class="kw">in</span> <span class="bu">range</span>(ncols): </span>
+<span id="cb12-167"><a href="#cb12-167" aria-hidden="true" tabindex="-1"></a>            voips.append([row_i <span class="op">*</span> nrows <span class="op">+</span> col_i, (row_i <span class="op">+</span> <span class="dv">1</span>)<span class="op">*</span> nrows <span class="op">+</span> col_i])</span>
+<span id="cb12-168"><a href="#cb12-168" aria-hidden="true" tabindex="-1"></a>     </span>
+<span id="cb12-169"><a href="#cb12-169" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> col_i <span class="kw">in</span> <span class="bu">range</span>(ncols <span class="op">-</span> <span class="dv">1</span>): </span>
+<span id="cb12-170"><a href="#cb12-170" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> row_i <span class="kw">in</span> <span class="bu">range</span>(nrows): </span>
+<span id="cb12-171"><a href="#cb12-171" aria-hidden="true" tabindex="-1"></a>            hoips.append([row_i <span class="op">*</span> nrows <span class="op">+</span> col_i, row_i <span class="op">*</span> nrows <span class="op">+</span> col_i <span class="op">+</span> <span class="dv">1</span>])</span>
+<span id="cb12-172"><a href="#cb12-172" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-173"><a href="#cb12-173" aria-hidden="true" tabindex="-1"></a>    oips <span class="op">=</span> voips <span class="op">+</span> hoips</span>
+<span id="cb12-174"><a href="#cb12-174" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-175"><a href="#cb12-175" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> oips</span>
+<span id="cb12-176"><a href="#cb12-176" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-177"><a href="#cb12-177" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-178"><a href="#cb12-178" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> get_ransac_pair_points(oips, kpts_descr_list): </span>
+<span id="cb12-179"><a href="#cb12-179" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-180"><a href="#cb12-180" aria-hidden="true" tabindex="-1"></a>    ransac_points_pair_list <span class="op">=</span> []</span>
+<span id="cb12-181"><a href="#cb12-181" aria-hidden="true" tabindex="-1"></a>    ransac_matrix_list <span class="op">=</span> []</span>
+<span id="cb12-182"><a href="#cb12-182" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-183"><a href="#cb12-183" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i, j <span class="kw">in</span> oips: </span>
+<span id="cb12-184"><a href="#cb12-184" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-185"><a href="#cb12-185" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Detect keypoints and descriptors</span></span>
+<span id="cb12-186"><a href="#cb12-186" aria-hidden="true" tabindex="-1"></a>        keypoints1, descriptors1 <span class="op">=</span> kpts_descr_list[i] <span class="co">#sift.detectAndCompute(im1_gray, None)</span></span>
+<span id="cb12-187"><a href="#cb12-187" aria-hidden="true" tabindex="-1"></a>        keypoints2, descriptors2 <span class="op">=</span> kpts_descr_list[j] <span class="co">#sift.detectAndCompute(im2_gray, None)</span></span>
 <span id="cb12-188"><a href="#cb12-188" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-189"><a href="#cb12-189" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Extract the (potentially) matched keypoints</span></span>
-<span id="cb12-190"><a href="#cb12-190" aria-hidden="true" tabindex="-1"></a>        points1 <span class="op">=</span> np.float32([keypoints1[m.queryIdx].pt <span class="cf">for</span> m <span class="kw">in</span> matches]).reshape(<span class="op">-</span><span class="dv">1</span>, <span class="dv">1</span>, <span class="dv">2</span>)</span>
-<span id="cb12-191"><a href="#cb12-191" aria-hidden="true" tabindex="-1"></a>        points2 <span class="op">=</span> np.float32([keypoints2[m.trainIdx].pt <span class="cf">for</span> m <span class="kw">in</span> matches]).reshape(<span class="op">-</span><span class="dv">1</span>, <span class="dv">1</span>, <span class="dv">2</span>)</span>
+<span id="cb12-189"><a href="#cb12-189" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Use BFMatcher to find the best matches</span></span>
+<span id="cb12-190"><a href="#cb12-190" aria-hidden="true" tabindex="-1"></a>        bf <span class="op">=</span> cv2.BFMatcher(cv2.NORM_L2, crossCheck<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb12-191"><a href="#cb12-191" aria-hidden="true" tabindex="-1"></a>        matches <span class="op">=</span> bf.match(descriptors1, descriptors2)</span>
 <span id="cb12-192"><a href="#cb12-192" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-193"><a href="#cb12-193" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Compute RANSAC selection mask </span></span>
-<span id="cb12-194"><a href="#cb12-194" aria-hidden="true" tabindex="-1"></a>        <span class="co"># (we do not need the transformation matrix now)  </span></span>
-<span id="cb12-195"><a href="#cb12-195" aria-hidden="true" tabindex="-1"></a>        transformation_rigid_matrix, mask <span class="op">=</span> cv2.estimateAffinePartial2D(points1, points2)</span>
-<span id="cb12-196"><a href="#cb12-196" aria-hidden="true" tabindex="-1"></a>        is_ransac <span class="op">=</span> mask.flatten().astype(<span class="bu">bool</span>) </span>
-<span id="cb12-197"><a href="#cb12-197" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-198"><a href="#cb12-198" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Select RANSAC pair points </span></span>
-<span id="cb12-199"><a href="#cb12-199" aria-hidden="true" tabindex="-1"></a>        ransac_points1 <span class="op">=</span> np.array(points1)[is_ransac]</span>
-<span id="cb12-200"><a href="#cb12-200" aria-hidden="true" tabindex="-1"></a>        ransac_points2 <span class="op">=</span> np.array(points2)[is_ransac]</span>
-<span id="cb12-201"><a href="#cb12-201" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-202"><a href="#cb12-202" aria-hidden="true" tabindex="-1"></a>        <span class="co"># trying to simplify shape </span></span>
-<span id="cb12-203"><a href="#cb12-203" aria-hidden="true" tabindex="-1"></a>        ransac_points_pair_list.append([ransac_points1.reshape([<span class="op">-</span><span class="dv">1</span>, <span class="dv">2</span>]), ransac_points2.reshape([<span class="op">-</span><span class="dv">1</span>, <span class="dv">2</span>])])</span>
-<span id="cb12-204"><a href="#cb12-204" aria-hidden="true" tabindex="-1"></a>        ransac_matrix_list.append(transformation_rigid_matrix)</span>
-<span id="cb12-205"><a href="#cb12-205" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-206"><a href="#cb12-206" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> ransac_points_pair_list, ransac_matrix_list </span>
-<span id="cb12-207"><a href="#cb12-207" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-193"><a href="#cb12-193" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Sort the matches based on distance (best matches first)</span></span>
+<span id="cb12-194"><a href="#cb12-194" aria-hidden="true" tabindex="-1"></a>        matches <span class="op">=</span> <span class="bu">sorted</span>(matches, key<span class="op">=</span><span class="kw">lambda</span> x: x.distance)</span>
+<span id="cb12-195"><a href="#cb12-195" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-196"><a href="#cb12-196" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Extract the (potentially) matched keypoints</span></span>
+<span id="cb12-197"><a href="#cb12-197" aria-hidden="true" tabindex="-1"></a>        points1 <span class="op">=</span> np.float32([keypoints1[m.queryIdx].pt <span class="cf">for</span> m <span class="kw">in</span> matches]).reshape(<span class="op">-</span><span class="dv">1</span>, <span class="dv">1</span>, <span class="dv">2</span>)</span>
+<span id="cb12-198"><a href="#cb12-198" aria-hidden="true" tabindex="-1"></a>        points2 <span class="op">=</span> np.float32([keypoints2[m.trainIdx].pt <span class="cf">for</span> m <span class="kw">in</span> matches]).reshape(<span class="op">-</span><span class="dv">1</span>, <span class="dv">1</span>, <span class="dv">2</span>)</span>
+<span id="cb12-199"><a href="#cb12-199" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-200"><a href="#cb12-200" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Compute RANSAC selection mask </span></span>
+<span id="cb12-201"><a href="#cb12-201" aria-hidden="true" tabindex="-1"></a>        <span class="co"># (we do not need the transformation matrix now)  </span></span>
+<span id="cb12-202"><a href="#cb12-202" aria-hidden="true" tabindex="-1"></a>        transformation_rigid_matrix, mask <span class="op">=</span> cv2.estimateAffinePartial2D(points1, points2)</span>
+<span id="cb12-203"><a href="#cb12-203" aria-hidden="true" tabindex="-1"></a>        is_ransac <span class="op">=</span> mask.flatten().astype(<span class="bu">bool</span>) </span>
+<span id="cb12-204"><a href="#cb12-204" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-205"><a href="#cb12-205" aria-hidden="true" tabindex="-1"></a>        <span class="co"># Select RANSAC pair points </span></span>
+<span id="cb12-206"><a href="#cb12-206" aria-hidden="true" tabindex="-1"></a>        ransac_points1 <span class="op">=</span> np.array(points1)[is_ransac]</span>
+<span id="cb12-207"><a href="#cb12-207" aria-hidden="true" tabindex="-1"></a>        ransac_points2 <span class="op">=</span> np.array(points2)[is_ransac]</span>
 <span id="cb12-208"><a href="#cb12-208" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-209"><a href="#cb12-209" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> add_ransac_markers(axs, oips, ransac_points_pair_list): </span>
-<span id="cb12-210"><a href="#cb12-210" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Add red and green markers for corresponding points in all tiles. '''</span></span>
-<span id="cb12-211"><a href="#cb12-211" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-212"><a href="#cb12-212" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'Adding RANSAC markers to live plot...'</span>)</span>
-<span id="cb12-213"><a href="#cb12-213" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-214"><a href="#cb12-214" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> im_pair, points_pair <span class="kw">in</span> <span class="bu">zip</span>(oips, ransac_points_pair_list): </span>
-<span id="cb12-215"><a href="#cb12-215" aria-hidden="true" tabindex="-1"></a>      </span>
-<span id="cb12-216"><a href="#cb12-216" aria-hidden="true" tabindex="-1"></a>        i, j <span class="op">=</span> im_pair</span>
-<span id="cb12-217"><a href="#cb12-217" aria-hidden="true" tabindex="-1"></a>        points_i, points_j <span class="op">=</span> points_pair </span>
-<span id="cb12-218"><a href="#cb12-218" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-219"><a href="#cb12-219" aria-hidden="true" tabindex="-1"></a>        xi, yi <span class="op">=</span> points_i.T</span>
-<span id="cb12-220"><a href="#cb12-220" aria-hidden="true" tabindex="-1"></a>        xj, yj <span class="op">=</span> points_j.T </span>
-<span id="cb12-221"><a href="#cb12-221" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-222"><a href="#cb12-222" aria-hidden="true" tabindex="-1"></a>        axs[i].scatter(xi, yi, color<span class="op">=</span><span class="st">'r'</span>, alpha<span class="op">=</span><span class="fl">0.3</span>) <span class="co"># red is fixed </span></span>
-<span id="cb12-223"><a href="#cb12-223" aria-hidden="true" tabindex="-1"></a>        axs[j].scatter(xj, yj, color<span class="op">=</span><span class="st">'g'</span>, alpha<span class="op">=</span><span class="fl">0.3</span>) <span class="co"># green moves </span></span>
-<span id="cb12-224"><a href="#cb12-224" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-225"><a href="#cb12-225" aria-hidden="true" tabindex="-1"></a>        <span class="co"># need to add lines ... </span></span>
-<span id="cb12-226"><a href="#cb12-226" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-227"><a href="#cb12-227" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-228"><a href="#cb12-228" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-229"><a href="#cb12-229" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> get_x0_list(nrows, ncols, tile_h, tile_w, margin<span class="op">=</span><span class="dv">20</span>): </span>
-<span id="cb12-230"><a href="#cb12-230" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Initial flat tile positions list. '''</span></span>
-<span id="cb12-231"><a href="#cb12-231" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-232"><a href="#cb12-232" aria-hidden="true" tabindex="-1"></a>    row_idxs, col_idxs <span class="op">=</span> np.indices([nrows, ncols])</span>
-<span id="cb12-233"><a href="#cb12-233" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-234"><a href="#cb12-234" aria-hidden="true" tabindex="-1"></a>    x0 <span class="op">=</span> col_idxs <span class="op">*</span> (tile_w <span class="op">+</span> margin)</span>
-<span id="cb12-235"><a href="#cb12-235" aria-hidden="true" tabindex="-1"></a>    y0 <span class="op">=</span> row_idxs <span class="op">*</span> (tile_h <span class="op">+</span> margin)</span>
-<span id="cb12-236"><a href="#cb12-236" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-237"><a href="#cb12-237" aria-hidden="true" tabindex="-1"></a>    b0 <span class="op">=</span> np.dstack([x0, y0]).reshape([<span class="op">-</span><span class="dv">1</span>, <span class="dv">2</span>]) <span class="co"># xy pairs</span></span>
-<span id="cb12-238"><a href="#cb12-238" aria-hidden="true" tabindex="-1"></a>    b0_flat <span class="op">=</span> b0.flatten()</span>
-<span id="cb12-239"><a href="#cb12-239" aria-hidden="true" tabindex="-1"></a>    b0_flat <span class="op">=</span> b0_flat.astype(<span class="bu">float</span>)</span>
-<span id="cb12-240"><a href="#cb12-240" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-241"><a href="#cb12-241" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> b0_flat</span>
-<span id="cb12-242"><a href="#cb12-242" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-243"><a href="#cb12-243" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> get_extent_list(b_flat, tile_h, tile_w): </span>
-<span id="cb12-244"><a href="#cb12-244" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Compute tile images extents on canvas. </span></span>
-<span id="cb12-245"><a href="#cb12-245" aria-hidden="true" tabindex="-1"></a><span class="co">    </span></span>
-<span id="cb12-246"><a href="#cb12-246" aria-hidden="true" tabindex="-1"></a><span class="co">    extent : left, right, bottom, top</span></span>
-<span id="cb12-247"><a href="#cb12-247" aria-hidden="true" tabindex="-1"></a><span class="co">    '''</span></span>
-<span id="cb12-248"><a href="#cb12-248" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-249"><a href="#cb12-249" aria-hidden="true" tabindex="-1"></a>    b_x, b_y <span class="op">=</span> b_flat.reshape([<span class="op">-</span><span class="dv">1</span>, <span class="dv">2</span>]).T</span>
-<span id="cb12-250"><a href="#cb12-250" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-251"><a href="#cb12-251" aria-hidden="true" tabindex="-1"></a>    <span class="co"># extent = left, right, bottom, top</span></span>
-<span id="cb12-252"><a href="#cb12-252" aria-hidden="true" tabindex="-1"></a>    extent_list <span class="op">=</span> np.c_[b_x, b_x <span class="op">+</span> tile_w, b_y <span class="op">+</span> tile_h, b_y] </span>
-<span id="cb12-253"><a href="#cb12-253" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-254"><a href="#cb12-254" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> extent_list</span>
-<span id="cb12-255"><a href="#cb12-255" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-256"><a href="#cb12-256" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-257"><a href="#cb12-257" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> get_canvas_rpp_list(rpp_list, oip_list, b_flat):</span>
-<span id="cb12-258"><a href="#cb12-258" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Compute canvas positions of red and green points. '''</span></span>
-<span id="cb12-259"><a href="#cb12-259" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-260"><a href="#cb12-260" aria-hidden="true" tabindex="-1"></a>    left, top <span class="op">=</span> b_flat.reshape([<span class="op">-</span><span class="dv">1</span>, <span class="dv">2</span>]).T</span>
-<span id="cb12-261"><a href="#cb12-261" aria-hidden="true" tabindex="-1"></a>    tile_xy_list <span class="op">=</span> np.c_[left, top].reshape([<span class="op">-</span><span class="dv">1</span>, <span class="dv">1</span>, <span class="dv">2</span>]) <span class="co"># tile canvas positions  </span></span>
-<span id="cb12-262"><a href="#cb12-262" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-263"><a href="#cb12-263" aria-hidden="true" tabindex="-1"></a>    <span class="co"># compute ransac points canvas positions from local tile point positions </span></span>
-<span id="cb12-264"><a href="#cb12-264" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-265"><a href="#cb12-265" aria-hidden="true" tabindex="-1"></a>    canvas_rpp_list <span class="op">=</span> []</span>
-<span id="cb12-266"><a href="#cb12-266" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> [i, j], [pts_i, pts_j] <span class="kw">in</span> <span class="bu">zip</span>(oip_list, rpp_list):</span>
-<span id="cb12-267"><a href="#cb12-267" aria-hidden="true" tabindex="-1"></a>        canvas_pts_i <span class="op">=</span> pts_i <span class="op">+</span> tile_xy_list[i]</span>
-<span id="cb12-268"><a href="#cb12-268" aria-hidden="true" tabindex="-1"></a>        canvas_pts_j <span class="op">=</span> pts_j <span class="op">+</span> tile_xy_list[j]</span>
-<span id="cb12-269"><a href="#cb12-269" aria-hidden="true" tabindex="-1"></a>        canvas_rpp_list.append([canvas_pts_i, canvas_pts_j])</span>
-<span id="cb12-270"><a href="#cb12-270" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-271"><a href="#cb12-271" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> canvas_rpp_list</span>
-<span id="cb12-272"><a href="#cb12-272" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-273"><a href="#cb12-273" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-274"><a href="#cb12-274" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> total_distance(b_flat, rpp_list, oip_list): </span>
-<span id="cb12-275"><a href="#cb12-275" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Compute distances. '''</span></span>
-<span id="cb12-276"><a href="#cb12-276" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-277"><a href="#cb12-277" aria-hidden="true" tabindex="-1"></a>    <span class="co"># generate canvas ransac point positions for tile positions vector b_flat </span></span>
-<span id="cb12-278"><a href="#cb12-278" aria-hidden="true" tabindex="-1"></a>    canvas_rpp_list <span class="op">=</span> get_canvas_rpp_list(rpp_list, oip_list, b_flat)</span>
+<span id="cb12-209"><a href="#cb12-209" aria-hidden="true" tabindex="-1"></a>        <span class="co"># trying to simplify shape </span></span>
+<span id="cb12-210"><a href="#cb12-210" aria-hidden="true" tabindex="-1"></a>        ransac_points_pair_list.append([ransac_points1.reshape([<span class="op">-</span><span class="dv">1</span>, <span class="dv">2</span>]), ransac_points2.reshape([<span class="op">-</span><span class="dv">1</span>, <span class="dv">2</span>])])</span>
+<span id="cb12-211"><a href="#cb12-211" aria-hidden="true" tabindex="-1"></a>        ransac_matrix_list.append(transformation_rigid_matrix)</span>
+<span id="cb12-212"><a href="#cb12-212" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-213"><a href="#cb12-213" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> ransac_points_pair_list, ransac_matrix_list </span>
+<span id="cb12-214"><a href="#cb12-214" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-215"><a href="#cb12-215" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-216"><a href="#cb12-216" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> add_ransac_markers(axs, oips, ransac_points_pair_list): </span>
+<span id="cb12-217"><a href="#cb12-217" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Add red and green markers for corresponding points in all tiles. '''</span></span>
+<span id="cb12-218"><a href="#cb12-218" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-219"><a href="#cb12-219" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'Adding RANSAC markers to live plot...'</span>)</span>
+<span id="cb12-220"><a href="#cb12-220" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-221"><a href="#cb12-221" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> im_pair, points_pair <span class="kw">in</span> <span class="bu">zip</span>(oips, ransac_points_pair_list): </span>
+<span id="cb12-222"><a href="#cb12-222" aria-hidden="true" tabindex="-1"></a>      </span>
+<span id="cb12-223"><a href="#cb12-223" aria-hidden="true" tabindex="-1"></a>        i, j <span class="op">=</span> im_pair</span>
+<span id="cb12-224"><a href="#cb12-224" aria-hidden="true" tabindex="-1"></a>        points_i, points_j <span class="op">=</span> points_pair </span>
+<span id="cb12-225"><a href="#cb12-225" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-226"><a href="#cb12-226" aria-hidden="true" tabindex="-1"></a>        xi, yi <span class="op">=</span> points_i.T</span>
+<span id="cb12-227"><a href="#cb12-227" aria-hidden="true" tabindex="-1"></a>        xj, yj <span class="op">=</span> points_j.T </span>
+<span id="cb12-228"><a href="#cb12-228" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-229"><a href="#cb12-229" aria-hidden="true" tabindex="-1"></a>        axs[i].scatter(xi, yi, color<span class="op">=</span><span class="st">'r'</span>, alpha<span class="op">=</span><span class="fl">0.3</span>) <span class="co"># red is fixed </span></span>
+<span id="cb12-230"><a href="#cb12-230" aria-hidden="true" tabindex="-1"></a>        axs[j].scatter(xj, yj, color<span class="op">=</span><span class="st">'g'</span>, alpha<span class="op">=</span><span class="fl">0.3</span>) <span class="co"># green moves </span></span>
+<span id="cb12-231"><a href="#cb12-231" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-232"><a href="#cb12-232" aria-hidden="true" tabindex="-1"></a>        <span class="co"># need to add lines ... </span></span>
+<span id="cb12-233"><a href="#cb12-233" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-234"><a href="#cb12-234" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-235"><a href="#cb12-235" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-236"><a href="#cb12-236" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> get_x0_list(nrows, ncols, tile_h, tile_w, margin<span class="op">=</span><span class="dv">20</span>): </span>
+<span id="cb12-237"><a href="#cb12-237" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Initial flat tile positions list. '''</span></span>
+<span id="cb12-238"><a href="#cb12-238" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-239"><a href="#cb12-239" aria-hidden="true" tabindex="-1"></a>    row_idxs, col_idxs <span class="op">=</span> np.indices([nrows, ncols])</span>
+<span id="cb12-240"><a href="#cb12-240" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-241"><a href="#cb12-241" aria-hidden="true" tabindex="-1"></a>    x0 <span class="op">=</span> col_idxs <span class="op">*</span> (tile_w <span class="op">+</span> margin)</span>
+<span id="cb12-242"><a href="#cb12-242" aria-hidden="true" tabindex="-1"></a>    y0 <span class="op">=</span> row_idxs <span class="op">*</span> (tile_h <span class="op">+</span> margin)</span>
+<span id="cb12-243"><a href="#cb12-243" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-244"><a href="#cb12-244" aria-hidden="true" tabindex="-1"></a>    b0 <span class="op">=</span> np.dstack([x0, y0]).reshape([<span class="op">-</span><span class="dv">1</span>, <span class="dv">2</span>]) <span class="co"># xy pairs</span></span>
+<span id="cb12-245"><a href="#cb12-245" aria-hidden="true" tabindex="-1"></a>    b0_flat <span class="op">=</span> b0.flatten()</span>
+<span id="cb12-246"><a href="#cb12-246" aria-hidden="true" tabindex="-1"></a>    b0_flat <span class="op">=</span> b0_flat.astype(<span class="bu">float</span>)</span>
+<span id="cb12-247"><a href="#cb12-247" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-248"><a href="#cb12-248" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> b0_flat</span>
+<span id="cb12-249"><a href="#cb12-249" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-250"><a href="#cb12-250" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> get_extent_list(b_flat, tile_h, tile_w): </span>
+<span id="cb12-251"><a href="#cb12-251" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Compute tile images extents on canvas. </span></span>
+<span id="cb12-252"><a href="#cb12-252" aria-hidden="true" tabindex="-1"></a><span class="co">    </span></span>
+<span id="cb12-253"><a href="#cb12-253" aria-hidden="true" tabindex="-1"></a><span class="co">    extent : left, right, bottom, top</span></span>
+<span id="cb12-254"><a href="#cb12-254" aria-hidden="true" tabindex="-1"></a><span class="co">    '''</span></span>
+<span id="cb12-255"><a href="#cb12-255" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-256"><a href="#cb12-256" aria-hidden="true" tabindex="-1"></a>    b_x, b_y <span class="op">=</span> b_flat.reshape([<span class="op">-</span><span class="dv">1</span>, <span class="dv">2</span>]).T</span>
+<span id="cb12-257"><a href="#cb12-257" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-258"><a href="#cb12-258" aria-hidden="true" tabindex="-1"></a>    <span class="co"># extent = left, right, bottom, top</span></span>
+<span id="cb12-259"><a href="#cb12-259" aria-hidden="true" tabindex="-1"></a>    extent_list <span class="op">=</span> np.c_[b_x, b_x <span class="op">+</span> tile_w, b_y <span class="op">+</span> tile_h, b_y] </span>
+<span id="cb12-260"><a href="#cb12-260" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-261"><a href="#cb12-261" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> extent_list</span>
+<span id="cb12-262"><a href="#cb12-262" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-263"><a href="#cb12-263" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-264"><a href="#cb12-264" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> get_canvas_rpp_list(rpp_list, oip_list, b_flat):</span>
+<span id="cb12-265"><a href="#cb12-265" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Compute canvas positions of red and green points. '''</span></span>
+<span id="cb12-266"><a href="#cb12-266" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-267"><a href="#cb12-267" aria-hidden="true" tabindex="-1"></a>    left, top <span class="op">=</span> b_flat.reshape([<span class="op">-</span><span class="dv">1</span>, <span class="dv">2</span>]).T</span>
+<span id="cb12-268"><a href="#cb12-268" aria-hidden="true" tabindex="-1"></a>    tile_xy_list <span class="op">=</span> np.c_[left, top].reshape([<span class="op">-</span><span class="dv">1</span>, <span class="dv">1</span>, <span class="dv">2</span>]) <span class="co"># tile canvas positions  </span></span>
+<span id="cb12-269"><a href="#cb12-269" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-270"><a href="#cb12-270" aria-hidden="true" tabindex="-1"></a>    <span class="co"># compute ransac points canvas positions from local tile point positions </span></span>
+<span id="cb12-271"><a href="#cb12-271" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-272"><a href="#cb12-272" aria-hidden="true" tabindex="-1"></a>    canvas_rpp_list <span class="op">=</span> []</span>
+<span id="cb12-273"><a href="#cb12-273" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> [i, j], [pts_i, pts_j] <span class="kw">in</span> <span class="bu">zip</span>(oip_list, rpp_list):</span>
+<span id="cb12-274"><a href="#cb12-274" aria-hidden="true" tabindex="-1"></a>        canvas_pts_i <span class="op">=</span> pts_i <span class="op">+</span> tile_xy_list[i]</span>
+<span id="cb12-275"><a href="#cb12-275" aria-hidden="true" tabindex="-1"></a>        canvas_pts_j <span class="op">=</span> pts_j <span class="op">+</span> tile_xy_list[j]</span>
+<span id="cb12-276"><a href="#cb12-276" aria-hidden="true" tabindex="-1"></a>        canvas_rpp_list.append([canvas_pts_i, canvas_pts_j])</span>
+<span id="cb12-277"><a href="#cb12-277" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-278"><a href="#cb12-278" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> canvas_rpp_list</span>
 <span id="cb12-279"><a href="#cb12-279" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-280"><a href="#cb12-280" aria-hidden="true" tabindex="-1"></a>    <span class="co"># for all ransac point pairs compute average pair distance </span></span>
-<span id="cb12-281"><a href="#cb12-281" aria-hidden="true" tabindex="-1"></a>    dist_list <span class="op">=</span> []</span>
-<span id="cb12-282"><a href="#cb12-282" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> canvas_rpp <span class="kw">in</span> canvas_rpp_list: </span>
-<span id="cb12-283"><a href="#cb12-283" aria-hidden="true" tabindex="-1"></a>        pts_i, pts_j <span class="op">=</span> canvas_rpp</span>
-<span id="cb12-284"><a href="#cb12-284" aria-hidden="true" tabindex="-1"></a>        dist <span class="op">=</span> np.<span class="bu">sum</span>(np.sqrt(np.<span class="bu">sum</span>((pts_i <span class="op">-</span> pts_j)<span class="op">**</span><span class="dv">2</span>, axis<span class="op">=</span><span class="dv">1</span>))) <span class="co"># average distance for single pair</span></span>
-<span id="cb12-285"><a href="#cb12-285" aria-hidden="true" tabindex="-1"></a>        dist_list.append(dist)</span>
+<span id="cb12-280"><a href="#cb12-280" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-281"><a href="#cb12-281" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> total_distance(b_flat, rpp_list, oip_list): </span>
+<span id="cb12-282"><a href="#cb12-282" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Compute distances. '''</span></span>
+<span id="cb12-283"><a href="#cb12-283" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-284"><a href="#cb12-284" aria-hidden="true" tabindex="-1"></a>    <span class="co"># generate canvas ransac point positions for tile positions vector b_flat </span></span>
+<span id="cb12-285"><a href="#cb12-285" aria-hidden="true" tabindex="-1"></a>    canvas_rpp_list <span class="op">=</span> get_canvas_rpp_list(rpp_list, oip_list, b_flat)</span>
 <span id="cb12-286"><a href="#cb12-286" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-287"><a href="#cb12-287" aria-hidden="true" tabindex="-1"></a>    total_dist <span class="op">=</span> np.<span class="bu">sum</span>(dist_list)</span>
-<span id="cb12-288"><a href="#cb12-288" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-289"><a href="#cb12-289" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> total_dist </span>
-<span id="cb12-290"><a href="#cb12-290" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-291"><a href="#cb12-291" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-292"><a href="#cb12-292" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> plot_vectors(canvas_rpp_list, oip_list, ax): </span>
-<span id="cb12-293"><a href="#cb12-293" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Plot vectors from `canvas_rpp_list` on active canvas `ax` with overlapping image pair list `oip_list`. '''</span></span>
-<span id="cb12-294"><a href="#cb12-294" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-295"><a href="#cb12-295" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i, [rpp, oip] <span class="kw">in</span> <span class="bu">enumerate</span>(<span class="bu">zip</span>(canvas_rpp_list, oip_list)): </span>
-<span id="cb12-296"><a href="#cb12-296" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-297"><a href="#cb12-297" aria-hidden="true" tabindex="-1"></a>        im_i, im_j <span class="op">=</span> oip </span>
-<span id="cb12-298"><a href="#cb12-298" aria-hidden="true" tabindex="-1"></a>        color <span class="op">=</span> <span class="st">'w'</span></span>
-<span id="cb12-299"><a href="#cb12-299" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> im_j <span class="op">==</span> im_i <span class="op">+</span> <span class="dv">1</span>: </span>
-<span id="cb12-300"><a href="#cb12-300" aria-hidden="true" tabindex="-1"></a>            color <span class="op">=</span> <span class="st">'orange'</span></span>
-<span id="cb12-301"><a href="#cb12-301" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-302"><a href="#cb12-302" aria-hidden="true" tabindex="-1"></a>        pts_i, pts_j <span class="op">=</span> rpp</span>
-<span id="cb12-303"><a href="#cb12-303" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> pair <span class="kw">in</span> <span class="bu">zip</span>(pts_i, pts_j): </span>
-<span id="cb12-304"><a href="#cb12-304" aria-hidden="true" tabindex="-1"></a>            [xi , yi], [xj, yj] <span class="op">=</span> pair</span>
-<span id="cb12-305"><a href="#cb12-305" aria-hidden="true" tabindex="-1"></a>            ax.plot([xi, xj], [yi, yj], color<span class="op">=</span>color)</span>
-<span id="cb12-306"><a href="#cb12-306" aria-hidden="true" tabindex="-1"></a>            ax.scatter([xi, xj], [yi, yj], s<span class="op">=</span>[<span class="dv">25</span>, <span class="dv">10</span>], color<span class="op">=</span>[<span class="st">'r'</span>, <span class="st">'g'</span>])</span>
-<span id="cb12-307"><a href="#cb12-307" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-308"><a href="#cb12-308" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-309"><a href="#cb12-309" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> crop(ax, extent_list): </span>
-<span id="cb12-310"><a href="#cb12-310" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-311"><a href="#cb12-311" aria-hidden="true" tabindex="-1"></a>    left, right, bottom, top <span class="op">=</span> extent_list.T </span>
-<span id="cb12-312"><a href="#cb12-312" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-313"><a href="#cb12-313" aria-hidden="true" tabindex="-1"></a>    xlim <span class="op">=</span> [<span class="bu">min</span>(left), <span class="bu">max</span>(right)]</span>
-<span id="cb12-314"><a href="#cb12-314" aria-hidden="true" tabindex="-1"></a>    ylim <span class="op">=</span> [<span class="bu">max</span>(bottom), <span class="bu">min</span>(top)]</span>
+<span id="cb12-287"><a href="#cb12-287" aria-hidden="true" tabindex="-1"></a>    <span class="co"># for all ransac point pairs compute average pair distance </span></span>
+<span id="cb12-288"><a href="#cb12-288" aria-hidden="true" tabindex="-1"></a>    dist_list <span class="op">=</span> []</span>
+<span id="cb12-289"><a href="#cb12-289" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> canvas_rpp <span class="kw">in</span> canvas_rpp_list: </span>
+<span id="cb12-290"><a href="#cb12-290" aria-hidden="true" tabindex="-1"></a>        pts_i, pts_j <span class="op">=</span> canvas_rpp</span>
+<span id="cb12-291"><a href="#cb12-291" aria-hidden="true" tabindex="-1"></a>        dist <span class="op">=</span> np.<span class="bu">sum</span>(np.sqrt(np.<span class="bu">sum</span>((pts_i <span class="op">-</span> pts_j)<span class="op">**</span><span class="dv">2</span>, axis<span class="op">=</span><span class="dv">1</span>))) <span class="co"># average distance for single pair</span></span>
+<span id="cb12-292"><a href="#cb12-292" aria-hidden="true" tabindex="-1"></a>        dist_list.append(dist)</span>
+<span id="cb12-293"><a href="#cb12-293" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-294"><a href="#cb12-294" aria-hidden="true" tabindex="-1"></a>    total_dist <span class="op">=</span> np.<span class="bu">sum</span>(dist_list)</span>
+<span id="cb12-295"><a href="#cb12-295" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-296"><a href="#cb12-296" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> total_dist </span>
+<span id="cb12-297"><a href="#cb12-297" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-298"><a href="#cb12-298" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-299"><a href="#cb12-299" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> plot_vectors(canvas_rpp_list, oip_list, ax): </span>
+<span id="cb12-300"><a href="#cb12-300" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Plot vectors from `canvas_rpp_list` on active canvas `ax` with overlapping image pair list `oip_list`. '''</span></span>
+<span id="cb12-301"><a href="#cb12-301" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-302"><a href="#cb12-302" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> i, [rpp, oip] <span class="kw">in</span> <span class="bu">enumerate</span>(<span class="bu">zip</span>(canvas_rpp_list, oip_list)): </span>
+<span id="cb12-303"><a href="#cb12-303" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-304"><a href="#cb12-304" aria-hidden="true" tabindex="-1"></a>        im_i, im_j <span class="op">=</span> oip </span>
+<span id="cb12-305"><a href="#cb12-305" aria-hidden="true" tabindex="-1"></a>        color <span class="op">=</span> <span class="st">'w'</span></span>
+<span id="cb12-306"><a href="#cb12-306" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> im_j <span class="op">==</span> im_i <span class="op">+</span> <span class="dv">1</span>: </span>
+<span id="cb12-307"><a href="#cb12-307" aria-hidden="true" tabindex="-1"></a>            color <span class="op">=</span> <span class="st">'orange'</span></span>
+<span id="cb12-308"><a href="#cb12-308" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-309"><a href="#cb12-309" aria-hidden="true" tabindex="-1"></a>        pts_i, pts_j <span class="op">=</span> rpp</span>
+<span id="cb12-310"><a href="#cb12-310" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> pair <span class="kw">in</span> <span class="bu">zip</span>(pts_i, pts_j): </span>
+<span id="cb12-311"><a href="#cb12-311" aria-hidden="true" tabindex="-1"></a>            [xi , yi], [xj, yj] <span class="op">=</span> pair</span>
+<span id="cb12-312"><a href="#cb12-312" aria-hidden="true" tabindex="-1"></a>            ax.plot([xi, xj], [yi, yj], color<span class="op">=</span>color)</span>
+<span id="cb12-313"><a href="#cb12-313" aria-hidden="true" tabindex="-1"></a>            ax.scatter([xi, xj], [yi, yj], s<span class="op">=</span>[<span class="dv">25</span>, <span class="dv">10</span>], color<span class="op">=</span>[<span class="st">'r'</span>, <span class="st">'g'</span>])</span>
+<span id="cb12-314"><a href="#cb12-314" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb12-315"><a href="#cb12-315" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-316"><a href="#cb12-316" aria-hidden="true" tabindex="-1"></a>    ax.set_xlim(xlim)</span>
-<span id="cb12-317"><a href="#cb12-317" aria-hidden="true" tabindex="-1"></a>    ax.set_ylim(ylim)</span>
-<span id="cb12-318"><a href="#cb12-318" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-319"><a href="#cb12-319" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-320"><a href="#cb12-320" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> remove_outliers(rpp_list, oip_list, nrows, ncols, max_delta<span class="op">=</span><span class="dv">20</span>, verbose<span class="op">=</span><span class="va">True</span>): </span>
-<span id="cb12-321"><a href="#cb12-321" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''</span></span>
-<span id="cb12-322"><a href="#cb12-322" aria-hidden="true" tabindex="-1"></a><span class="co">    Remove vector outliers from rpp and oip lists based on `max_delta` pixels shift. </span></span>
-<span id="cb12-323"><a href="#cb12-323" aria-hidden="true" tabindex="-1"></a><span class="co">    '''</span></span>
-<span id="cb12-324"><a href="#cb12-324" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-316"><a href="#cb12-316" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> crop(ax, extent_list): </span>
+<span id="cb12-317"><a href="#cb12-317" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-318"><a href="#cb12-318" aria-hidden="true" tabindex="-1"></a>    left, right, bottom, top <span class="op">=</span> extent_list.T </span>
+<span id="cb12-319"><a href="#cb12-319" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-320"><a href="#cb12-320" aria-hidden="true" tabindex="-1"></a>    xlim <span class="op">=</span> [<span class="bu">min</span>(left), <span class="bu">max</span>(right)]</span>
+<span id="cb12-321"><a href="#cb12-321" aria-hidden="true" tabindex="-1"></a>    ylim <span class="op">=</span> [<span class="bu">max</span>(bottom), <span class="bu">min</span>(top)]</span>
+<span id="cb12-322"><a href="#cb12-322" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-323"><a href="#cb12-323" aria-hidden="true" tabindex="-1"></a>    ax.set_xlim(xlim)</span>
+<span id="cb12-324"><a href="#cb12-324" aria-hidden="true" tabindex="-1"></a>    ax.set_ylim(ylim)</span>
 <span id="cb12-325"><a href="#cb12-325" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-326"><a href="#cb12-326" aria-hidden="true" tabindex="-1"></a>    rpp_list_ok <span class="op">=</span> []</span>
-<span id="cb12-327"><a href="#cb12-327" aria-hidden="true" tabindex="-1"></a>    oip_list_ok <span class="op">=</span> []</span>
-<span id="cb12-328"><a href="#cb12-328" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> rpp, oip <span class="kw">in</span> <span class="bu">zip</span>(rpp_list, oip_list): </span>
-<span id="cb12-329"><a href="#cb12-329" aria-hidden="true" tabindex="-1"></a>        <span class="co"># we need to detect if oip is a horizontal or a vertical tile pair  </span></span>
-<span id="cb12-330"><a href="#cb12-330" aria-hidden="true" tabindex="-1"></a>        tile_i, tile_j <span class="op">=</span> oip</span>
-<span id="cb12-331"><a href="#cb12-331" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> tile_j <span class="op">-</span> tile_i <span class="op">==</span> <span class="dv">1</span>: </span>
-<span id="cb12-332"><a href="#cb12-332" aria-hidden="true" tabindex="-1"></a>            orientation <span class="op">=</span> <span class="st">'horizontal'</span></span>
-<span id="cb12-333"><a href="#cb12-333" aria-hidden="true" tabindex="-1"></a>        <span class="cf">elif</span> tile_j <span class="op">-</span> tile_i <span class="op">==</span> ncols: </span>
-<span id="cb12-334"><a href="#cb12-334" aria-hidden="true" tabindex="-1"></a>            orientation <span class="op">=</span> <span class="st">'vertical'</span> </span>
-<span id="cb12-335"><a href="#cb12-335" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>: </span>
-<span id="cb12-336"><a href="#cb12-336" aria-hidden="true" tabindex="-1"></a>            <span class="cf">assert</span> <span class="va">False</span>, <span class="ss">f'Oops, tile pair </span><span class="sc">{</span>oip<span class="sc">}</span><span class="ss"> is inconsistent with tile grid.'</span> </span>
-<span id="cb12-337"><a href="#cb12-337" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-338"><a href="#cb12-338" aria-hidden="true" tabindex="-1"></a>        pts_i, pts_j <span class="op">=</span> rpp </span>
-<span id="cb12-339"><a href="#cb12-339" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-340"><a href="#cb12-340" aria-hidden="true" tabindex="-1"></a>        vectors_ij <span class="op">=</span> pts_j <span class="op">-</span> pts_i</span>
-<span id="cb12-341"><a href="#cb12-341" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> orientation <span class="op">==</span> <span class="st">'horizontal'</span>: </span>
-<span id="cb12-342"><a href="#cb12-342" aria-hidden="true" tabindex="-1"></a>            deltas <span class="op">=</span> np.<span class="bu">abs</span>(vectors_ij[:, <span class="dv">1</span>]) </span>
-<span id="cb12-343"><a href="#cb12-343" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>: </span>
-<span id="cb12-344"><a href="#cb12-344" aria-hidden="true" tabindex="-1"></a>            deltas <span class="op">=</span> np.<span class="bu">abs</span>(vectors_ij[:, <span class="dv">0</span>])</span>
-<span id="cb12-345"><a href="#cb12-345" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-346"><a href="#cb12-346" aria-hidden="true" tabindex="-1"></a>        is_ok <span class="op">=</span> deltas <span class="op">&lt;</span> max_delta</span>
-<span id="cb12-347"><a href="#cb12-347" aria-hidden="true" tabindex="-1"></a>        pts_i_ok <span class="op">=</span> pts_i[is_ok]</span>
-<span id="cb12-348"><a href="#cb12-348" aria-hidden="true" tabindex="-1"></a>        pts_j_ok <span class="op">=</span> pts_j[is_ok]</span>
-<span id="cb12-349"><a href="#cb12-349" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-350"><a href="#cb12-350" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="bu">len</span>(pts_i_ok) <span class="op">!=</span> <span class="dv">0</span>: </span>
-<span id="cb12-351"><a href="#cb12-351" aria-hidden="true" tabindex="-1"></a>            rpp_list_ok.append([pts_i_ok, pts_j_ok])</span>
-<span id="cb12-352"><a href="#cb12-352" aria-hidden="true" tabindex="-1"></a>            oip_list_ok.append(oip)</span>
-<span id="cb12-353"><a href="#cb12-353" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>: </span>
-<span id="cb12-354"><a href="#cb12-354" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> verbose: </span>
-<span id="cb12-355"><a href="#cb12-355" aria-hidden="true" tabindex="-1"></a>                <span class="bu">print</span>(<span class="ss">f'Could not detect corresponding feature points in tile pair </span><span class="sc">{</span>oip<span class="sc">}</span><span class="ss"> '</span>)</span>
+<span id="cb12-326"><a href="#cb12-326" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-327"><a href="#cb12-327" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> remove_outliers(rpp_list, oip_list, nrows, ncols, max_delta<span class="op">=</span><span class="dv">20</span>, verbose<span class="op">=</span><span class="va">True</span>): </span>
+<span id="cb12-328"><a href="#cb12-328" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''</span></span>
+<span id="cb12-329"><a href="#cb12-329" aria-hidden="true" tabindex="-1"></a><span class="co">    Remove vector outliers from rpp and oip lists based on `max_delta` pixels shift. </span></span>
+<span id="cb12-330"><a href="#cb12-330" aria-hidden="true" tabindex="-1"></a><span class="co">    '''</span></span>
+<span id="cb12-331"><a href="#cb12-331" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-332"><a href="#cb12-332" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-333"><a href="#cb12-333" aria-hidden="true" tabindex="-1"></a>    rpp_list_ok <span class="op">=</span> []</span>
+<span id="cb12-334"><a href="#cb12-334" aria-hidden="true" tabindex="-1"></a>    oip_list_ok <span class="op">=</span> []</span>
+<span id="cb12-335"><a href="#cb12-335" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> rpp, oip <span class="kw">in</span> <span class="bu">zip</span>(rpp_list, oip_list): </span>
+<span id="cb12-336"><a href="#cb12-336" aria-hidden="true" tabindex="-1"></a>        <span class="co"># we need to detect if oip is a horizontal or a vertical tile pair  </span></span>
+<span id="cb12-337"><a href="#cb12-337" aria-hidden="true" tabindex="-1"></a>        tile_i, tile_j <span class="op">=</span> oip</span>
+<span id="cb12-338"><a href="#cb12-338" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> tile_j <span class="op">-</span> tile_i <span class="op">==</span> <span class="dv">1</span>: </span>
+<span id="cb12-339"><a href="#cb12-339" aria-hidden="true" tabindex="-1"></a>            orientation <span class="op">=</span> <span class="st">'horizontal'</span></span>
+<span id="cb12-340"><a href="#cb12-340" aria-hidden="true" tabindex="-1"></a>        <span class="cf">elif</span> tile_j <span class="op">-</span> tile_i <span class="op">==</span> ncols: </span>
+<span id="cb12-341"><a href="#cb12-341" aria-hidden="true" tabindex="-1"></a>            orientation <span class="op">=</span> <span class="st">'vertical'</span> </span>
+<span id="cb12-342"><a href="#cb12-342" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>: </span>
+<span id="cb12-343"><a href="#cb12-343" aria-hidden="true" tabindex="-1"></a>            <span class="cf">assert</span> <span class="va">False</span>, <span class="ss">f'Oops, tile pair </span><span class="sc">{</span>oip<span class="sc">}</span><span class="ss"> is inconsistent with tile grid.'</span> </span>
+<span id="cb12-344"><a href="#cb12-344" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-345"><a href="#cb12-345" aria-hidden="true" tabindex="-1"></a>        pts_i, pts_j <span class="op">=</span> rpp </span>
+<span id="cb12-346"><a href="#cb12-346" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-347"><a href="#cb12-347" aria-hidden="true" tabindex="-1"></a>        vectors_ij <span class="op">=</span> pts_j <span class="op">-</span> pts_i</span>
+<span id="cb12-348"><a href="#cb12-348" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> orientation <span class="op">==</span> <span class="st">'horizontal'</span>: </span>
+<span id="cb12-349"><a href="#cb12-349" aria-hidden="true" tabindex="-1"></a>            deltas <span class="op">=</span> np.<span class="bu">abs</span>(vectors_ij[:, <span class="dv">1</span>]) </span>
+<span id="cb12-350"><a href="#cb12-350" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>: </span>
+<span id="cb12-351"><a href="#cb12-351" aria-hidden="true" tabindex="-1"></a>            deltas <span class="op">=</span> np.<span class="bu">abs</span>(vectors_ij[:, <span class="dv">0</span>])</span>
+<span id="cb12-352"><a href="#cb12-352" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-353"><a href="#cb12-353" aria-hidden="true" tabindex="-1"></a>        is_ok <span class="op">=</span> deltas <span class="op">&lt;</span> max_delta</span>
+<span id="cb12-354"><a href="#cb12-354" aria-hidden="true" tabindex="-1"></a>        pts_i_ok <span class="op">=</span> pts_i[is_ok]</span>
+<span id="cb12-355"><a href="#cb12-355" aria-hidden="true" tabindex="-1"></a>        pts_j_ok <span class="op">=</span> pts_j[is_ok]</span>
 <span id="cb12-356"><a href="#cb12-356" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-357"><a href="#cb12-357" aria-hidden="true" tabindex="-1"></a>    <span class="co"># </span><span class="al">TODO</span><span class="co"> check if each tile has at least one vector </span></span>
-<span id="cb12-358"><a href="#cb12-358" aria-hidden="true" tabindex="-1"></a>    oip_tiles <span class="op">=</span> np.array(oip_list_ok).flatten()</span>
-<span id="cb12-359"><a href="#cb12-359" aria-hidden="true" tabindex="-1"></a>    floating_tiles <span class="op">=</span> <span class="bu">list</span>(<span class="bu">set</span>(oip_tiles) <span class="op">-</span> <span class="bu">set</span>(<span class="bu">range</span>(nrows <span class="op">*</span> ncols)))</span>
-<span id="cb12-360"><a href="#cb12-360" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="bu">len</span>(floating_tiles) <span class="op">&gt;</span> <span class="dv">0</span>: </span>
-<span id="cb12-361"><a href="#cb12-361" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="ss">f'Could not find any key points for tiles: </span><span class="sc">{</span>floating_tiles<span class="sc">}</span><span class="ss">'</span>)</span>
-<span id="cb12-362"><a href="#cb12-362" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-363"><a href="#cb12-363" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> rpp_list_ok, oip_list_ok</span>
-<span id="cb12-364"><a href="#cb12-364" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-365"><a href="#cb12-365" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-366"><a href="#cb12-366" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> make_stitched(ims, extent_list, save_to<span class="op">=</span><span class="va">None</span>): </span>
-<span id="cb12-367"><a href="#cb12-367" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Create a stitched mosaic image from tile images `ims` and tile positions `extent_list`. </span></span>
-<span id="cb12-368"><a href="#cb12-368" aria-hidden="true" tabindex="-1"></a><span class="co">    </span></span>
-<span id="cb12-369"><a href="#cb12-369" aria-hidden="true" tabindex="-1"></a><span class="co">    Returns: stitched_im </span></span>
-<span id="cb12-370"><a href="#cb12-370" aria-hidden="true" tabindex="-1"></a><span class="co">    '''</span></span>
-<span id="cb12-371"><a href="#cb12-371" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-372"><a href="#cb12-372" aria-hidden="true" tabindex="-1"></a>    <span class="co"># round off to integer pixel positions  </span></span>
-<span id="cb12-373"><a href="#cb12-373" aria-hidden="true" tabindex="-1"></a>    l, r, b, t <span class="op">=</span> np.<span class="bu">round</span>(extent_list).astype(<span class="bu">int</span>).T </span>
-<span id="cb12-374"><a href="#cb12-374" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-375"><a href="#cb12-375" aria-hidden="true" tabindex="-1"></a>    <span class="co"># shift origin</span></span>
-<span id="cb12-376"><a href="#cb12-376" aria-hidden="true" tabindex="-1"></a>    left <span class="op">=</span> l <span class="op">-</span> <span class="bu">min</span>(l)</span>
-<span id="cb12-377"><a href="#cb12-377" aria-hidden="true" tabindex="-1"></a>    right <span class="op">=</span> r <span class="op">-</span> <span class="bu">min</span>(l)</span>
-<span id="cb12-378"><a href="#cb12-378" aria-hidden="true" tabindex="-1"></a>    bottom <span class="op">=</span> b <span class="op">-</span> <span class="bu">min</span>(t)</span>
-<span id="cb12-379"><a href="#cb12-379" aria-hidden="true" tabindex="-1"></a>    top <span class="op">=</span> t <span class="op">-</span> <span class="bu">min</span>(t) </span>
-<span id="cb12-380"><a href="#cb12-380" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-381"><a href="#cb12-381" aria-hidden="true" tabindex="-1"></a>    <span class="co"># canvas_size </span></span>
-<span id="cb12-382"><a href="#cb12-382" aria-hidden="true" tabindex="-1"></a>    canvas_h <span class="op">=</span> <span class="bu">max</span>(b) <span class="op">-</span> <span class="bu">min</span>(t) </span>
-<span id="cb12-383"><a href="#cb12-383" aria-hidden="true" tabindex="-1"></a>    canvas_w <span class="op">=</span> <span class="bu">max</span>(r) <span class="op">-</span> <span class="bu">min</span>(l)</span>
-<span id="cb12-384"><a href="#cb12-384" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-385"><a href="#cb12-385" aria-hidden="true" tabindex="-1"></a>    <span class="co"># determine number of channels for input images</span></span>
-<span id="cb12-386"><a href="#cb12-386" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-387"><a href="#cb12-387" aria-hidden="true" tabindex="-1"></a>    im_shape <span class="op">=</span> ims[<span class="dv">0</span>].shape </span>
-<span id="cb12-388"><a href="#cb12-388" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="bu">len</span>(im_shape) <span class="op">==</span> <span class="dv">2</span>: </span>
-<span id="cb12-389"><a href="#cb12-389" aria-hidden="true" tabindex="-1"></a>        n_channels <span class="op">=</span> <span class="dv">1</span></span>
-<span id="cb12-390"><a href="#cb12-390" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> <span class="bu">len</span>(im_shape) <span class="op">==</span> <span class="dv">3</span>: </span>
-<span id="cb12-391"><a href="#cb12-391" aria-hidden="true" tabindex="-1"></a>        n_channels <span class="op">=</span> im_shape[<span class="dv">2</span>]</span>
-<span id="cb12-392"><a href="#cb12-392" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>: </span>
-<span id="cb12-393"><a href="#cb12-393" aria-hidden="true" tabindex="-1"></a>        <span class="cf">assert</span> <span class="va">False</span>, <span class="ss">f'Unknown image shape: </span><span class="sc">{</span>im_shape<span class="sc">}</span><span class="ss">'</span></span>
-<span id="cb12-394"><a href="#cb12-394" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-395"><a href="#cb12-395" aria-hidden="true" tabindex="-1"></a>    <span class="co"># create empty canvas </span></span>
-<span id="cb12-396"><a href="#cb12-396" aria-hidden="true" tabindex="-1"></a>    dtype <span class="op">=</span> ims[<span class="dv">0</span>].dtype</span>
-<span id="cb12-397"><a href="#cb12-397" aria-hidden="true" tabindex="-1"></a>    stitched_im <span class="op">=</span> np.zeros([canvas_h, canvas_w, n_channels], dtype<span class="op">=</span>dtype)</span>
-<span id="cb12-398"><a href="#cb12-398" aria-hidden="true" tabindex="-1"></a>    </span>
-<span id="cb12-399"><a href="#cb12-399" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> im, l, r, b, t <span class="kw">in</span> <span class="bu">zip</span>(ims, left, right, bottom, top): </span>
-<span id="cb12-400"><a href="#cb12-400" aria-hidden="true" tabindex="-1"></a>        stitched_im[t:b, l:r] <span class="op">=</span> im </span>
+<span id="cb12-357"><a href="#cb12-357" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="bu">len</span>(pts_i_ok) <span class="op">!=</span> <span class="dv">0</span>: </span>
+<span id="cb12-358"><a href="#cb12-358" aria-hidden="true" tabindex="-1"></a>            rpp_list_ok.append([pts_i_ok, pts_j_ok])</span>
+<span id="cb12-359"><a href="#cb12-359" aria-hidden="true" tabindex="-1"></a>            oip_list_ok.append(oip)</span>
+<span id="cb12-360"><a href="#cb12-360" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>: </span>
+<span id="cb12-361"><a href="#cb12-361" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> verbose: </span>
+<span id="cb12-362"><a href="#cb12-362" aria-hidden="true" tabindex="-1"></a>                <span class="bu">print</span>(<span class="ss">f'Could not detect corresponding feature points in tile pair </span><span class="sc">{</span>oip<span class="sc">}</span><span class="ss"> '</span>)</span>
+<span id="cb12-363"><a href="#cb12-363" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-364"><a href="#cb12-364" aria-hidden="true" tabindex="-1"></a>    <span class="co"># </span><span class="al">TODO</span><span class="co"> check if each tile has at least one vector </span></span>
+<span id="cb12-365"><a href="#cb12-365" aria-hidden="true" tabindex="-1"></a>    oip_tiles <span class="op">=</span> np.array(oip_list_ok).flatten()</span>
+<span id="cb12-366"><a href="#cb12-366" aria-hidden="true" tabindex="-1"></a>    floating_tiles <span class="op">=</span> <span class="bu">list</span>(<span class="bu">set</span>(oip_tiles) <span class="op">-</span> <span class="bu">set</span>(<span class="bu">range</span>(nrows <span class="op">*</span> ncols)))</span>
+<span id="cb12-367"><a href="#cb12-367" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="bu">len</span>(floating_tiles) <span class="op">&gt;</span> <span class="dv">0</span>: </span>
+<span id="cb12-368"><a href="#cb12-368" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="ss">f'Could not find any key points for tiles: </span><span class="sc">{</span>floating_tiles<span class="sc">}</span><span class="ss">'</span>)</span>
+<span id="cb12-369"><a href="#cb12-369" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-370"><a href="#cb12-370" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> rpp_list_ok, oip_list_ok</span>
+<span id="cb12-371"><a href="#cb12-371" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-372"><a href="#cb12-372" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-373"><a href="#cb12-373" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> make_stitched(ims, extent_list, save_to<span class="op">=</span><span class="va">None</span>): </span>
+<span id="cb12-374"><a href="#cb12-374" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Create a stitched mosaic image from tile images `ims` and tile positions `extent_list`. </span></span>
+<span id="cb12-375"><a href="#cb12-375" aria-hidden="true" tabindex="-1"></a><span class="co">    </span></span>
+<span id="cb12-376"><a href="#cb12-376" aria-hidden="true" tabindex="-1"></a><span class="co">    Returns: stitched_im </span></span>
+<span id="cb12-377"><a href="#cb12-377" aria-hidden="true" tabindex="-1"></a><span class="co">    '''</span></span>
+<span id="cb12-378"><a href="#cb12-378" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-379"><a href="#cb12-379" aria-hidden="true" tabindex="-1"></a>    <span class="co"># round off to integer pixel positions  </span></span>
+<span id="cb12-380"><a href="#cb12-380" aria-hidden="true" tabindex="-1"></a>    l, r, b, t <span class="op">=</span> np.<span class="bu">round</span>(extent_list).astype(<span class="bu">int</span>).T </span>
+<span id="cb12-381"><a href="#cb12-381" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-382"><a href="#cb12-382" aria-hidden="true" tabindex="-1"></a>    <span class="co"># shift origin</span></span>
+<span id="cb12-383"><a href="#cb12-383" aria-hidden="true" tabindex="-1"></a>    left <span class="op">=</span> l <span class="op">-</span> <span class="bu">min</span>(l)</span>
+<span id="cb12-384"><a href="#cb12-384" aria-hidden="true" tabindex="-1"></a>    right <span class="op">=</span> r <span class="op">-</span> <span class="bu">min</span>(l)</span>
+<span id="cb12-385"><a href="#cb12-385" aria-hidden="true" tabindex="-1"></a>    bottom <span class="op">=</span> b <span class="op">-</span> <span class="bu">min</span>(t)</span>
+<span id="cb12-386"><a href="#cb12-386" aria-hidden="true" tabindex="-1"></a>    top <span class="op">=</span> t <span class="op">-</span> <span class="bu">min</span>(t) </span>
+<span id="cb12-387"><a href="#cb12-387" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-388"><a href="#cb12-388" aria-hidden="true" tabindex="-1"></a>    <span class="co"># canvas_size </span></span>
+<span id="cb12-389"><a href="#cb12-389" aria-hidden="true" tabindex="-1"></a>    canvas_h <span class="op">=</span> <span class="bu">max</span>(b) <span class="op">-</span> <span class="bu">min</span>(t) </span>
+<span id="cb12-390"><a href="#cb12-390" aria-hidden="true" tabindex="-1"></a>    canvas_w <span class="op">=</span> <span class="bu">max</span>(r) <span class="op">-</span> <span class="bu">min</span>(l)</span>
+<span id="cb12-391"><a href="#cb12-391" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-392"><a href="#cb12-392" aria-hidden="true" tabindex="-1"></a>    <span class="co"># determine number of channels for input images</span></span>
+<span id="cb12-393"><a href="#cb12-393" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-394"><a href="#cb12-394" aria-hidden="true" tabindex="-1"></a>    im_shape <span class="op">=</span> ims[<span class="dv">0</span>].shape </span>
+<span id="cb12-395"><a href="#cb12-395" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> <span class="bu">len</span>(im_shape) <span class="op">==</span> <span class="dv">2</span>: </span>
+<span id="cb12-396"><a href="#cb12-396" aria-hidden="true" tabindex="-1"></a>        n_channels <span class="op">=</span> <span class="dv">1</span></span>
+<span id="cb12-397"><a href="#cb12-397" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> <span class="bu">len</span>(im_shape) <span class="op">==</span> <span class="dv">3</span>: </span>
+<span id="cb12-398"><a href="#cb12-398" aria-hidden="true" tabindex="-1"></a>        n_channels <span class="op">=</span> im_shape[<span class="dv">2</span>]</span>
+<span id="cb12-399"><a href="#cb12-399" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>: </span>
+<span id="cb12-400"><a href="#cb12-400" aria-hidden="true" tabindex="-1"></a>        <span class="cf">assert</span> <span class="va">False</span>, <span class="ss">f'Unknown image shape: </span><span class="sc">{</span>im_shape<span class="sc">}</span><span class="ss">'</span></span>
 <span id="cb12-401"><a href="#cb12-401" aria-hidden="true" tabindex="-1"></a>        </span>
-<span id="cb12-402"><a href="#cb12-402" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> save_to <span class="op">!=</span> <span class="va">None</span>: </span>
-<span id="cb12-403"><a href="#cb12-403" aria-hidden="true" tabindex="-1"></a>        imageio.imsave(save_to, stitched_im)</span>
-<span id="cb12-404"><a href="#cb12-404" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="ss">f'Saving image to: </span><span class="sc">{</span>save_to<span class="sc">}</span><span class="ss">'</span>)</span>
-<span id="cb12-405"><a href="#cb12-405" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-406"><a href="#cb12-406" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> stitched_im </span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb12-402"><a href="#cb12-402" aria-hidden="true" tabindex="-1"></a>    <span class="co"># create empty canvas </span></span>
+<span id="cb12-403"><a href="#cb12-403" aria-hidden="true" tabindex="-1"></a>    dtype <span class="op">=</span> ims[<span class="dv">0</span>].dtype</span>
+<span id="cb12-404"><a href="#cb12-404" aria-hidden="true" tabindex="-1"></a>    stitched_im <span class="op">=</span> np.zeros([canvas_h, canvas_w, n_channels], dtype<span class="op">=</span>dtype)</span>
+<span id="cb12-405"><a href="#cb12-405" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-406"><a href="#cb12-406" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> im, l, r, b, t <span class="kw">in</span> <span class="bu">zip</span>(ims, left, right, bottom, top): </span>
+<span id="cb12-407"><a href="#cb12-407" aria-hidden="true" tabindex="-1"></a>        stitched_im[t:b, l:r] <span class="op">=</span> im </span>
+<span id="cb12-408"><a href="#cb12-408" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb12-409"><a href="#cb12-409" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> save_to <span class="op">!=</span> <span class="va">None</span>: </span>
+<span id="cb12-410"><a href="#cb12-410" aria-hidden="true" tabindex="-1"></a>        imageio.imsave(save_to, stitched_im)</span>
+<span id="cb12-411"><a href="#cb12-411" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(<span class="ss">f'Saving image to: </span><span class="sc">{</span>save_to<span class="sc">}</span><span class="ss">'</span>)</span>
+<span id="cb12-412"><a href="#cb12-412" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-413"><a href="#cb12-413" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> stitched_im </span>
+<span id="cb12-414"><a href="#cb12-414" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-415"><a href="#cb12-415" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> batch_stitch(im_files, nrows, ncols): </span>
+<span id="cb12-416"><a href="#cb12-416" aria-hidden="true" tabindex="-1"></a>    <span class="co">'''Silently perform all steps for stitching automatically.'''</span> </span>
+<span id="cb12-417"><a href="#cb12-417" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-418"><a href="#cb12-418" aria-hidden="true" tabindex="-1"></a>    tg <span class="op">=</span> Tilegrid(im_files, nrows, ncols, show_plot<span class="op">=</span><span class="va">False</span>, verbose<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb12-419"><a href="#cb12-419" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb12-420"><a href="#cb12-420" aria-hidden="true" tabindex="-1"></a>    tg.get_ransac_pair_points()</span>
+<span id="cb12-421"><a href="#cb12-421" aria-hidden="true" tabindex="-1"></a>    tg.register_tiles() <span class="co"># 3) shift tiles to optimal overlap  </span></span>
+<span id="cb12-422"><a href="#cb12-422" aria-hidden="true" tabindex="-1"></a>    stitched_im <span class="op">=</span> tg.make_stitched()</span>
+<span id="cb12-423"><a href="#cb12-423" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-424"><a href="#cb12-424" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> stitched_im</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output cell-output-stdout">
 <pre><code>Overwriting ../src/gridstitcher/stitcher.py</code></pre>
@@ -2093,8 +2111,8 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="./01_this-is-a-quarto-markdown-notebook.html" class="pagination-link" aria-label="This is a quarto markdown notebook">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">This is a quarto markdown notebook</span>
+      <a href="./01_our-piles-of-files-problem.html" class="pagination-link" aria-label="Our piles-of-tiles problem">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Our piles-of-tiles problem</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">

@@ -1,0 +1,66 @@
+---
+title: Our piles-of-tiles problem
+jupyter:
+  jupytext:
+    text_representation:
+      extension: .qmd
+      format_name: quarto
+      format_version: '1.0'
+      jupytext_version: 1.19.8
+  kernelspec:
+    display_name: Python 3 (ipykernel)
+    language: python
+    name: python3
+---
+
+As python developers within the Falnama research team we were confronted with 6x6 image tiles for each of the 35 pages of the Rotterdam Falnama manuscript. In order to make use of all this data we had to automate the image stitching process. Here is the result. 
+
+```{python}
+from fairdatanow import DataViewer, login, filters 
+import os
+import re 
+import matplotlib.pyplot as plt 
+import numpy as np 
+
+url = 'https://laboppad.nl/falnama-project' 
+
+# we need to use this complicated regular expression search string 
+# because we need to skip extra non-tile images that are also present in the same folders on our nextcloud 
+dv = DataViewer(login(url), **filters(search='.*IRR/IRR-tiles/[^/]+/[^/]+[.]tif', use_regex=True))
+irr_tiles = dv.download_filtered()
+
+# split into tile sets per manuscript page 
+dirnames = sorted(list(set([os.path.dirname(tile) for tile in irr_tiles])))
+tile_groups = [] 
+for dirname in dirnames: 
+    tiles_set = [tile for tile in irr_tiles if dirname in tile] 
+    tile_groups.append(tiles_set)
+```
+
+To stitch all image tiles for all 35 pages in one go, you can import the `batch_stitch()` function.  
+
+```{python}
+from gridstitcher import batch_stitch 
+
+# do the actual stitching 
+irr_stitched = []
+n = len(tile_groups) 
+for i, im_files in enumerate(tile_groups):  
+    print(f'Stitching {i}/{n-1}...', end='\r')
+    stitched_im = batch_stitch(tile_groups[i], nrows=6, ncols=6)
+    irr_stitched.append(stitched_im)
+
+# plot the stitched images 
+fig, axs = plt.subplots(nrows=7, ncols=5, figsize=[15, 25])
+axs = axs.flatten()
+titles = [os.path.basename(dirname) for dirname in dirnames]
+titles = [re.sub('_IRR.*', '', t) for t in titles]
+
+for i, im in enumerate(irr_stitched): 
+    im_rot = np.transpose(im, axes=[1, 0, 2])[:, ::-1]
+    axs[i].imshow(im_rot)
+    axs[i].axis('off')
+    axs[i].set_title(titles[i])
+```
+
+Nice, we can now have a look with our research team at these IRR images. It seems that the soot based black ink for all pages is rather similar... 

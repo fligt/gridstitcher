@@ -14,9 +14,9 @@ jupyter:
     name: python3
 ---
 
-You can find a lot of tutorials how to do simple image stitching using two photos and that is no problem. But what to do when I want to make a panorama from 4-6 images or more?
+*You can find a lot of tutorials how to do simple image stitching using two photos and that is no problem. But what to do when I want to make a panorama from 4-6 images or more?* 
 
-This question posted on stackoverflow, this article, make clear that robust automated stitching of multiple images presents a much harder problem. In case you are interested to learn how this works. Here follows a brief description of the consecutive steps of automated tile stitching algorithm implemented in gridstitcher. 
+This question posted on [stackoverflow](https://stackoverflow.com/questions/24563173/stitch-multiple-images-using-opencv-python), and this [article](https://web.archive.org/web/20140115053733/http://cs.bath.ac.uk:80/brown/papers/ijcv2007.pdf), make clear that robust automated stitching of multiple images presents a much harder problem. In case you are interested to learn how this works. Here follows a brief description of the consecutive steps of automated tile stitching algorithm implemented in `gridstitcher`. 
 
 ## Stitching the moon
 
@@ -85,11 +85,14 @@ import imageio
 
 class Tilegrid(): 
 
-    def __init__(self, im_files, nrows, ncols, filenames=True, tile_borders=True): 
+    def __init__(self, im_files, nrows, ncols, filenames=True, tile_borders=True, show_plot=True, verbose=True): 
         '''Create a Tilegrid object. ''' 
-
-        print(f'Initializing regular {nrows}x{ncols} tile grid...')
         
+        if verbose: 
+            print(f'Initializing regular {nrows}x{ncols} tile grid...')
+        
+        self.verbose = verbose
+        self.show_plot = show_plot  
         self.im_files = im_files
         self.im_names = [os.path.basename(f) for f in im_files]
         self.ims = [cv2.imread(f) for f in im_files] 
@@ -101,8 +104,9 @@ class Tilegrid():
 
         self.x0_flat = get_x0_list(nrows, ncols, self.tile_h, self.tile_w) 
         self.extent_list = get_extent_list(self.x0_flat, self.tile_h, self.tile_w) 
-
-        self.plot_tiles(filenames=filenames, tile_borders=tile_borders)
+        
+        if show_plot: 
+            self.plot_tiles(filenames=filenames, tile_borders=tile_borders)
         
 
     def plot_tiles(self, filenames=False, exist=False, tile_borders=False): 
@@ -140,7 +144,8 @@ class Tilegrid():
         
         Subsequently, remove outliers and empty pairs. '''
 
-        print('Detecting corresponding SIFT RANSAC point pairs...')
+        if self.verbose: 
+            print('Detecting corresponding SIFT RANSAC point pairs...')
 
         kpts_descr_list = make_kpts_descr_list(self.ims)
         oip_list = make_overlap_image_pairs(self.nrows, self.ncols)
@@ -149,32 +154,34 @@ class Tilegrid():
         rpp_list, _ = get_ransac_pair_points(oip_list, kpts_descr_list) 
         # remove outliers 
         self.rpp_list, self.oip_list = remove_outliers(rpp_list, oip_list, self.nrows, self.ncols, 
-                                                       max_delta=20, verbose=True)
+                                                       max_delta=20, verbose=self.verbose)
         # compute canvas coordinates 
         self.canvas_rpp_list = get_canvas_rpp_list(self.rpp_list, self.oip_list, self.x0_flat) 
-        
-        self.plot_vectors()
 
-        return self.fig
+        if self.show_plot:  
+            self.plot_vectors()
+            return self.fig
 
 
     def register_tiles(self): 
         '''Minimize sum of pairwise average distances with BFGS method. '''
 
-        print('Registering tiles...')        
+        if self.verbose: 
+            print('Registering tiles...')        
 
         self.pdistance = partial(total_distance, rpp_list=self.rpp_list, oip_list=self.oip_list)
-        self.result = sop.minimize(self.pdistance, self.x0_flat, method='BFGS', options={'disp': True}, callback=self.report_progress)
+        self.result = sop.minimize(self.pdistance, self.x0_flat, method='BFGS', options={'disp': self.verbose}, callback=self.report_progress)
         
         # update marker positions on canvas 
         self.canvas_rpp_list = get_canvas_rpp_list(self.rpp_list, self.oip_list, self.result.x)
         self.extent_list = get_extent_list(self.result.x, self.tile_h, self.tile_w) 
-        
-        self.ax.cla() 
-        self.plot_tiles(exist=True)
-        self.plot_vectors() 
 
-        return self.fig
+        if self.show_plot:     
+            self.ax.cla() 
+            self.plot_tiles(exist=True)
+            self.plot_vectors() 
+    
+            return self.fig
 
 
     #x_log = []
@@ -186,8 +193,8 @@ class Tilegrid():
     
         #x_log.append(x)
         dist = np.round(self.pdistance(x)) 
-    
-        print(f'Sum of tile distances: {dist}     ', end='\r')
+        if self.verbose: 
+            print(f'Sum of tile distances: {dist}     ', end='\r')
 
     def make_stitched(self, save_to=None):
     
@@ -475,4 +482,16 @@ def make_stitched(ims, extent_list, save_to=None):
         print(f'Saving image to: {save_to}')
 
     return stitched_im 
+
+def batch_stitch(im_files, nrows, ncols): 
+    '''Silently perform all steps for stitching automatically.''' 
+
+    tg = Tilegrid(im_files, nrows, ncols, show_plot=False, verbose=False)
+    
+    tg.get_ransac_pair_points()
+    tg.register_tiles() # 3) shift tiles to optimal overlap  
+    stitched_im = tg.make_stitched()
+
+    return stitched_im
 ```
+
