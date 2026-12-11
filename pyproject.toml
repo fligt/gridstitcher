@@ -1,0 +1,62 @@
+[project]
+name = "gridstitcher"
+version = "0.1.0"
+description = "Experimental package to automate stitching/registration of a regular grid of image tiles."
+readme = "README.md"
+license = "MIT" 
+license-files = ["LICENSE"]
+authors = [
+    { name = "Frank Ligterink" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "imageio>=2.38.2",
+    "matplotlib>=3.11.2",
+    "numpy>=2.4.6",
+    "opencv-python>=5.1.0.95",
+    "scipy>=1.17.1",
+]
+
+[project.urls]
+Homepage = "https://github.com/fligt/gridstitcher"
+Documentation = "https://fligt.github.io/gridstitcher"
+Repository = "https://github.com/fligt/gridstitcher"
+
+
+#[project.scripts]
+#fix-uv-jupytext = "fix_uv_jupytext:main"
+
+[build-system]
+requires = ["uv_build>=0.12.2,<0.14"]
+build-backend = "uv_build"
+
+# these new jupytext settings below should improve 
+# the compatibility between vscode (koen) and jupterlab (frank)
+# uncommented two lines directly below 
+# need to test if this now works  
+# toml parsing breaks, so commenting out again
+# instead now providing separate folders in ".nbs/" for pairing 
+
+#[tool.jupytext]
+#formats = "ipynb,qmd" 
+
+[[tool.jupytext.formats]]
+"notebooks/" = "qmd"
+"paired/docs_nbs/" = "ipynb"
+
+[[tool.jupytext.formats]]
+"src/gridstitcher/" = "py:percent"
+"paired/src_nbs/" = "ipynb"
+
+[dependency-groups]
+dev = [
+    "fairdatanow>=0.2.23",
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "jupyterlab-quarto>=0.3.5",
+    "jupytext>=1.19.8",
+    "nbclient>=0.11.0",
+    "pip>=26.3.1",
+]
+
+

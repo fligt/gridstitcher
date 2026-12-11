@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: "../docs/"
+  render: 
+    - "*.qmd" 
+
+format:
+  html:
+    theme: default
+    css: custom.css
+    code-fold: true 
+    mermaid: 
+      theme: neutral
+
+website:
+  title: "gridstitcher"
+  page-navigation: true
+  navbar:
+    background: primary
+    search: true
+    right: 
+      - icon: github
+        href: "https://github.com/fligt/gridstitcher"
+  sidebar:
+    style: floating
+    contents: auto
+  page-footer: "2026 Rijkserfgoedlaboratorium Amsterdam | made with jupydev"
