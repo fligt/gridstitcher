@@ -15,6 +15,18 @@ jupyter:
 ---
 
 ```{python}
+#| echo: false
+```
+
+*You can find a lot of tutorials how to do simple image stitching using two photos and that is no problem. But what to do when I want to make a panorama from 4-6 images or more?* 
+
+This question posted on [stackoverflow](https://stackoverflow.com/questions/24563173/stitch-multiple-images-using-opencv-python), and this [article](https://web.archive.org/web/20140115053733/http://cs.bath.ac.uk:80/brown/papers/ijcv2007.pdf), make clear that robust automated stitching of multiple images presents a much harder problem. In case you are interested to learn how this works. Here follows a brief description of the consecutive steps of automated tile stitching algorithm implemented in `gridstitcher`. 
+
+## Stitching the moon
+
+Due to the limited resolution of Infra-Red Reflectography (IRR) camera's, imaging was done by photographing 6x6 tiles for each of the 35 pages of the Rotterdam Falnama manuscript. All together quite an impressive pile of tiles. For now let's take a look at the tiles for the Moon page of the Falnama. 
+
+```{python}
 from fairdatanow import DataViewer, login, filters 
 
 url = 'https://laboppad.nl/falnama-project' 
