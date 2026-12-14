@@ -2,8 +2,6 @@ _docs/
 _proc/
 _nbs/
 
-# trying.. 
-viz/
 
 *.bak
 .gitattributes
