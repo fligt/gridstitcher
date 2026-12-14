@@ -13,6 +13,7 @@ jupyter:
     name: python3
 ---
 
+
 ```{python}
 #| echo: false
 ```
@@ -27,7 +28,7 @@ import matplotlib.pyplot as plt
 import numpy as np 
 
 url = 'https://laboppad.nl/falnama-project' 
-stitched_dir = '../viz/stitched' 
+stitched_dir = './viz/stitched' 
 
 # we need to use this complicated regular expression search string 
 # because we need to skip extra non-tile images that are also present in the same folders on our nextcloud 
