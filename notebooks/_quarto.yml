@@ -11,6 +11,7 @@ format:
     code-fold: true 
     mermaid: 
       theme: neutral
+    lightbox: true
 
 website:
   title: "gridstitcher"
